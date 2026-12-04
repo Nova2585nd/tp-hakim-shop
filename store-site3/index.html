@@ -1,0 +1,2229 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تجهیزات پزشکی حکیم</title>
+  <meta name="description" content="فروشگاه اینترنتی تجهیزات پزشکی حکیم؛ خرید تجهیزات پزشکی با قیمت مناسب، کالای اصل و ارسال به سراسر ایران.">
+  <meta name="theme-color" content="#1B3A93">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A93'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23F2A413' font-family='sans-serif'%3E%D8%A7%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <style>
+/* =========================================================
+   تجهیزات پزشکی حکیم — استایل اصلی
+   پالت: لاجورد (آبی ایرانی) + زعفران + انار
+   ========================================================= */
+
+:root {
+  --lajvard: #1B3A93;
+  --lajvard-700: #16307C;
+  --lajvard-900: #0E1F55;
+  --zaferan: #F2A413;
+  --zaferan-soft: #FFF3D6;
+  --anar: #C42348;
+  --sabz: #1B8A5A;
+
+  --bg: #F3F5FA;
+  --surface: #FFFFFF;
+  --surface-2: #F8FAFF;
+  --ink: #131A2B;
+  --ink-2: #3C4560;
+  --muted: #737C93;
+  --line: #E3E8F2;
+
+  --radius-s: 8px;
+  --radius: 14px;
+  --radius-l: 22px;
+  --shadow-s: 0 1px 2px rgba(16, 31, 85, .06), 0 2px 8px rgba(16, 31, 85, .05);
+  --shadow-m: 0 6px 24px rgba(16, 31, 85, .10);
+  --shadow-l: 0 18px 50px rgba(16, 31, 85, .18);
+
+  --container: 1240px;
+  --header-h: 108px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Vazirmatn, "Segoe UI", Tahoma, sans-serif;
+  font-size: 15px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+ul { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.5; font-weight: 800; }
+
+:focus-visible {
+  outline: 3px solid var(--zaferan);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.container { width: min(100% - 28px, var(--container)); margin-inline: auto; }
+.hidden { display: none !important; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- دکمه‌ها ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 11px 20px; border-radius: var(--radius-s);
+  font-weight: 700; font-size: 14px; transition: .18s ease;
+  border: 1px solid transparent; white-space: nowrap;
+}
+.btn-primary { background: var(--lajvard); color: #fff; }
+.btn-primary:hover { background: var(--lajvard-700); transform: translateY(-1px); }
+.btn-gold { background: var(--zaferan); color: #2A1E00; }
+.btn-gold:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.btn-ghost { border-color: var(--line); background: var(--surface); color: var(--ink-2); }
+.btn-ghost:hover { border-color: var(--lajvard); color: var(--lajvard); }
+.btn-danger { color: var(--anar); background: transparent; padding: 6px 10px; font-size: 13px; }
+.btn-danger:hover { background: color-mix(in srgb, var(--anar) 12%, transparent); border-radius: 8px; }
+.btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+.btn-block { width: 100%; }
+
+/* ---------- هدر ---------- */
+.header {
+  position: sticky; top: 0; z-index: 60;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  box-shadow: var(--shadow-s);
+}
+
+.header-main {
+  display: flex; align-items: center; gap: 18px;
+  padding: 12px 0;
+}
+
+.brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.brand-mark {
+  width: 42px; height: 42px; border-radius: 12px;
+  background: linear-gradient(140deg, var(--lajvard), var(--lajvard-900));
+  color: var(--zaferan);
+  display: grid; place-items: center;
+  font-size: 22px; font-weight: 900;
+  box-shadow: var(--shadow-s);
+}
+.brand-text strong { display: block; font-size: 19px; font-weight: 900; letter-spacing: -.3px; }
+.brand-text span { display: block; font-size: 11px; color: var(--muted); margin-top: -6px; }
+
+.search { position: relative; flex: 1; max-width: 620px; }
+.search input {
+  width: 100%; padding: 12px 42px 12px 14px;
+  background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: var(--radius-s); transition: .18s;
+}
+.search input:focus { border-color: var(--lajvard); background: var(--surface); outline: none; }
+.search .search-icon {
+  position: absolute; inset-inline-start: 14px; top: 50%; transform: translateY(-50%);
+  color: var(--muted); pointer-events: none;
+}
+.suggest {
+  position: absolute; inset-inline: 0; top: calc(100% + 6px);
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow-m);
+  overflow: hidden; z-index: 70;
+}
+.suggest li { padding: 10px 14px; display: flex; gap: 10px; align-items: center; cursor: pointer; font-size: 13.5px; }
+.suggest li:hover { background: var(--surface-2); }
+.suggest .s-price { margin-inline-start: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+
+.header-actions { display: flex; align-items: center; gap: 6px; margin-inline-start: auto; }
+.icon-btn {
+  width: 42px; height: 42px; border-radius: var(--radius-s);
+  display: grid; place-items: center; font-size: 19px;
+  border: 1px solid var(--line); background: var(--surface); position: relative;
+  transition: .18s;
+}
+.icon-btn:hover { border-color: var(--lajvard); color: var(--lajvard); }
+.badge-count {
+  position: absolute; top: -7px; inset-inline-start: -7px;
+  min-width: 20px; height: 20px; padding: 0 5px;
+  background: var(--anar); color: #fff;
+  border-radius: 999px; font-size: 11px; font-weight: 700;
+  display: grid; place-items: center;
+}
+
+.nav-bar { border-top: 1px solid var(--line); background: var(--surface); }
+.nav-list { display: flex; gap: 4px; overflow-x: auto; padding: 6px 0; scrollbar-width: thin; }
+.nav-list a {
+  padding: 7px 13px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+  color: var(--ink-2); white-space: nowrap; transition: .16s;
+}
+.nav-list a:hover { background: var(--surface-2); color: var(--lajvard); }
+.nav-list a.active { background: var(--lajvard); color: #fff; }
+
+/* ---------- اسلایدر صفحه اصلی ---------- */
+.slider {
+  position: relative; margin-top: 22px; overflow: hidden;
+  border-radius: var(--radius-l); background: var(--lajvard-900);
+  aspect-ratio: 16 / 6; min-height: 190px;
+}
+.slide { position: absolute; inset: 0; display: block; opacity: 0; visibility: hidden; transition: opacity .5s ease, visibility .5s; }
+.slide.on { opacity: 1; visibility: visible; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+.slide-demo {
+  height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 0 64px; color: #fff;
+  background: linear-gradient(120deg, hsl(var(--h, 222) 55% 20%), hsl(var(--h, 222) 58% 36%));
+}
+.slide-demo strong { font-size: clamp(20px, 3vw, 34px); font-weight: 900; }
+.slide-demo span { font-size: 14px; opacity: .85; max-width: 52ch; }
+.slide-caption {
+  position: absolute; inset-inline: 0; bottom: 0; padding: 36px 64px 34px;
+  color: #fff; font-weight: 800; font-size: clamp(16px, 2.2vw, 24px);
+  background: linear-gradient(to top, rgba(8, 15, 40, .62), transparent);
+}
+.slider-btn {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: rgba(255, 255, 255, .92); color: var(--lajvard-900);
+  display: grid; place-items: center; font-size: 18px; box-shadow: var(--shadow-s); transition: .18s;
+}
+.slider-btn:hover { background: #fff; }
+.slider-btn.prev { inset-inline-start: 14px; }
+.slider-btn.next { inset-inline-end: 14px; }
+.slider-dots { position: absolute; bottom: 12px; inset-inline: 0; z-index: 2; display: flex; gap: 6px; justify-content: center; }
+.slider-dots button { width: 8px; height: 8px; border-radius: 999px; background: rgba(255, 255, 255, .55); transition: .2s; }
+.slider-dots button.on { width: 22px; background: #fff; }
+
+/* ---------- سرویس‌ها ---------- */
+.services {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 20px;
+}
+.service {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px; display: flex; gap: 12px; align-items: center;
+}
+.service .s-ico {
+  width: 42px; height: 42px; border-radius: 12px; background: var(--zaferan-soft);
+  display: grid; place-items: center; font-size: 20px; flex-shrink: 0;
+}
+.service strong { display: block; font-size: 13.5px; }
+.service span { font-size: 11.5px; color: var(--muted); }
+
+/* ---------- بخش‌ها ---------- */
+.section { margin-top: 42px; }
+.section-head {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+}
+.section-head h2 { font-size: 20px; }
+.section-head .line { flex: 1; height: 1px; background: var(--line); }
+.section-head a { font-size: 13px; color: var(--lajvard); font-weight: 700; }
+
+.cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.cat-tile {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 14px; text-align: center; transition: .2s; display: block;
+}
+.cat-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-m); border-color: var(--lajvard); }
+.cat-tile .c-ico {
+  width: 54px; height: 54px; margin: 0 auto 10px; border-radius: 16px;
+  display: grid; place-items: center; font-size: 26px;
+}
+.cat-tile strong { font-size: 13.5px; display: block; }
+.cat-tile span { font-size: 11.5px; color: var(--muted); }
+
+/* ---------- کارت محصول ---------- */
+.grid-products {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+}
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; display: flex; flex-direction: column; position: relative;
+  transition: .2s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-m); border-color: color-mix(in srgb, var(--lajvard) 45%, var(--line)); }
+.card-media {
+  aspect-ratio: 1 / 1; display: grid; place-items: center; font-size: 52px;
+  position: relative; cursor: pointer;
+}
+.card-body { padding: 12px 13px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card-title {
+  font-size: 13.5px; font-weight: 600; line-height: 1.75; color: var(--ink);
+  display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden; min-height: 46px; cursor: pointer;
+}
+.card-title:hover { color: var(--lajvard); }
+.card-meta { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); }
+.rate { color: var(--zaferan); font-weight: 700; }
+.card-price { margin-top: auto; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.price-now { font-size: 16px; font-weight: 900; }
+.price-unit { font-size: 11px; color: var(--muted); font-weight: 400; }
+.price-old { font-size: 12px; color: var(--muted); text-decoration: line-through; }
+.off-tag {
+  background: var(--anar); color: #fff; border-radius: 999px;
+  padding: 1px 8px; font-size: 11.5px; font-weight: 700;
+}
+.card-actions { display: flex; gap: 6px; }
+.card-actions .btn { flex: 1; padding: 9px 10px; font-size: 13px; }
+.flag {
+  position: absolute; top: 10px; inset-inline-start: 10px;
+  background: var(--sabz); color: #fff; font-size: 11px; font-weight: 700;
+  padding: 3px 9px; border-radius: 999px;
+}
+.flag.out { background: var(--muted); }
+
+/* ---------- صفحه لیست ---------- */
+.list-layout { display: grid; grid-template-columns: 264px 1fr; gap: 18px; margin-top: 22px; align-items: start; }
+.filters {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px; position: sticky; top: calc(var(--header-h) + 12px);
+}
+.filter-block { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+.filter-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.filter-block h4 { font-size: 13.5px; margin-bottom: 10px; }
+.check { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.check input { accent-color: var(--lajvard); width: 16px; height: 16px; }
+.price-inputs { display: flex; gap: 8px; align-items: center; }
+.price-inputs input {
+  width: 100%; padding: 8px 10px; border: 1px solid var(--line);
+  border-radius: var(--radius-s); background: var(--surface-2); font-size: 12.5px;
+}
+.toolbar {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 10px 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.toolbar .count { font-size: 13px; color: var(--muted); margin-inline-start: auto; }
+.toolbar select {
+  padding: 8px 12px; border-radius: var(--radius-s);
+  border: 1px solid var(--line); background: var(--surface-2);
+}
+.pager { display: flex; gap: 6px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
+.pager button {
+  min-width: 38px; height: 38px; border-radius: var(--radius-s);
+  border: 1px solid var(--line); background: var(--surface); font-weight: 700; font-size: 13px;
+}
+.pager button.active { background: var(--lajvard); color: #fff; border-color: var(--lajvard); }
+.pager button:disabled { opacity: .45; }
+
+.empty {
+  background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius);
+  padding: 48px 20px; text-align: center; color: var(--muted);
+}
+.empty .e-ico { font-size: 46px; margin-bottom: 10px; }
+.empty h3 { color: var(--ink); font-size: 16px; margin-bottom: 6px; }
+
+/* ---------- صفحه محصول ---------- */
+.breadcrumb { font-size: 12.5px; color: var(--muted); padding: 16px 0 0; display: flex; gap: 6px; flex-wrap: wrap; }
+.breadcrumb a:hover { color: var(--lajvard); }
+
+.product { display: grid; grid-template-columns: 380px 1fr 280px; gap: 20px; margin-top: 14px; align-items: start; }
+.p-media {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  height: 360px; display: grid; place-items: center; font-size: 96px;
+}
+.p-info { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.p-info h1 { font-size: 20px; line-height: 1.8; }
+.p-tags { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.tag {
+  background: var(--surface-2); border: 1px solid var(--line);
+  padding: 4px 11px; border-radius: 999px; font-size: 12px; color: var(--ink-2);
+}
+.p-desc { color: var(--ink-2); font-size: 14px; margin: 14px 0; }
+.spec-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+.spec-table th, .spec-table td { padding: 10px 12px; text-align: start; border-bottom: 1px solid var(--line); }
+.spec-table th { width: 40%; color: var(--muted); font-weight: 600; }
+.p-buy {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; position: sticky; top: calc(var(--header-h) + 12px);
+}
+.p-buy .price-now { font-size: 22px; }
+.buy-row { display: flex; align-items: center; justify-content: space-between; font-size: 13px; color: var(--ink-2); padding: 8px 0; }
+.stock-ok { color: var(--sabz); font-weight: 700; }
+.stock-no { color: var(--anar); font-weight: 700; }
+
+/* ---------- سبد خرید (کشویی) ---------- */
+.drawer-backdrop {
+  position: fixed; inset: 0; background: rgba(8, 15, 40, .55);
+  z-index: 90; opacity: 0; pointer-events: none; transition: .22s;
+}
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed; inset-block: 0; inset-inline-end: 0; width: min(420px, 100%);
+  background: var(--bg); z-index: 95; display: flex; flex-direction: column;
+  transform: translateX(-100%); transition: transform .26s cubic-bezier(.3,.8,.4,1);
+  box-shadow: var(--shadow-l);
+}
+[dir="rtl"] .drawer { transform: translateX(-100%); }
+.drawer.open { transform: translateX(0) !important; }
+.drawer-head {
+  display: flex; align-items: center; gap: 10px; padding: 16px;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.drawer-head h3 { font-size: 16px; }
+.drawer-head .icon-btn { margin-inline-start: auto; }
+.drawer-body { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.drawer-foot { padding: 16px; background: var(--surface); border-top: 1px solid var(--line); }
+
+.cart-item {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 10px; display: grid; grid-template-columns: 62px 1fr; gap: 10px;
+}
+.cart-item .ci-media {
+  width: 62px; height: 62px; border-radius: 10px; display: grid; place-items: center; font-size: 28px;
+}
+.cart-item h4 { font-size: 13px; font-weight: 600; line-height: 1.7;
+  display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ci-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.qty { display: flex; align-items: center; gap: 2px; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.qty button { width: 26px; height: 26px; border-radius: 50%; font-weight: 900; color: var(--lajvard); font-size: 15px; }
+.qty button:disabled { color: var(--muted); }
+.qty span { min-width: 26px; text-align: center; font-size: 13px; font-weight: 700; }
+.ci-price { margin-inline-start: auto; font-weight: 800; font-size: 13.5px; }
+
+.sum-row { display: flex; justify-content: space-between; font-size: 13.5px; padding: 5px 0; color: var(--ink-2); }
+.sum-row.total { font-size: 16px; font-weight: 900; color: var(--ink); border-top: 1px dashed var(--line); margin-top: 8px; padding-top: 10px; }
+.sum-row .off { color: var(--anar); }
+
+/* ---------- تسویه حساب ---------- */
+.checkout { display: grid; grid-template-columns: 1fr 340px; gap: 18px; margin-top: 22px; align-items: start; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.panel h2 { font-size: 17px; margin-bottom: 4px; }
+.panel .hint { color: var(--muted); font-size: 12.5px; margin-bottom: 16px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 13px; font-weight: 600; }
+.field input, .field select, .field textarea {
+  padding: 11px 13px; border: 1px solid var(--line); border-radius: var(--radius-s);
+  background: var(--surface-2); transition: .16s; width: 100%;
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--lajvard); outline: none; background: var(--surface); }
+.field.error input, .field.error select, .field.error textarea { border-color: var(--anar); }
+.field .err { color: var(--anar); font-size: 11.5px; min-height: 16px; }
+.pay-note {
+  display: flex; align-items: center; gap: 12px; margin-top: 8px; padding: 14px 16px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2);
+}
+.pay-note > .ico { font-size: 24px; color: var(--lajvard); }
+.pay-note strong { display: block; font-size: 13.5px; }
+.pay-note span { font-size: 12px; color: var(--muted); }
+.pay-note.demo { border-style: dashed; }
+.pay-note.demo > .ico { color: var(--zaferan); }
+
+.success { text-align: center; padding: 56px 20px; }
+.success .s-ico {
+  width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 18px;
+  background: color-mix(in srgb, var(--sabz) 16%, transparent);
+  color: var(--sabz); display: grid; place-items: center; font-size: 42px;
+}
+.order-code {
+  display: inline-block; background: var(--surface-2); border: 1px dashed var(--line);
+  padding: 8px 18px; border-radius: var(--radius-s); font-weight: 900; margin: 12px 0 20px;
+}
+
+/* ---------- محتوای ثابت ---------- */
+.prose { max-width: 780px; }
+.prose h2 { font-size: 18px; margin: 20px 0 8px; }
+.prose p { color: var(--ink-2); }
+.prose ul.dots li { padding-inline-start: 18px; position: relative; color: var(--ink-2); }
+.prose ul.dots li::before {
+  content: ""; position: absolute; inset-inline-start: 0; top: 13px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--zaferan);
+}
+
+/* ---------- فوتر ---------- */
+.footer { margin-top: 56px; background: var(--surface); border-top: 1px solid var(--line); padding: 34px 0 0; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 24px; }
+.footer h4 { font-size: 14px; margin-bottom: 12px; }
+.footer li a, .footer p { color: var(--muted); font-size: 13px; }
+.footer li a:hover { color: var(--lajvard); }
+.footer-bottom {
+  border-top: 1px solid var(--line); margin-top: 26px; padding: 14px 0;
+  text-align: center; color: var(--muted); font-size: 12.5px;
+}
+.trust { display: flex; gap: 10px; margin-top: 12px; }
+.trust div {
+  width: 54px; height: 54px; border-radius: 12px; background: var(--surface-2);
+  border: 1px solid var(--line); display: grid; place-items: center; font-size: 22px;
+}
+
+/* ---------- توست ---------- */
+.toast-wrap {
+  position: fixed; bottom: 20px; inset-inline-start: 20px; z-index: 120;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.toast {
+  background: var(--ink); color: var(--bg); padding: 11px 18px; border-radius: 999px;
+  font-size: 13.5px; font-weight: 600; box-shadow: var(--shadow-l);
+  animation: toastIn .25s ease;
+}
+@keyframes toastIn { from { transform: translateY(14px); opacity: 0; } }
+
+/* ---------- ریسپانسیو ---------- */
+@media (max-width: 1080px) {
+  .grid-products { grid-template-columns: repeat(3, 1fr); }
+  .product { grid-template-columns: 300px 1fr; }
+  .p-buy { grid-column: 1 / -1; position: static; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 880px) {
+  :root { --header-h: 150px; }
+  .slider { aspect-ratio: 16 / 8; }
+  .slide-demo, .slide-caption { padding-inline: 56px; }
+  .services { grid-template-columns: repeat(2, 1fr); }
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .list-layout { grid-template-columns: 1fr; }
+  .filters { position: static; }
+  .checkout { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  body { font-size: 14px; }
+  .grid-products { grid-template-columns: repeat(2, 1fr); }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .header-main { flex-wrap: wrap; gap: 10px; }
+  .search { order: 3; flex-basis: 100%; max-width: none; }
+  .brand-text span { display: none; }
+  .product { grid-template-columns: 1fr; }
+  .p-media { height: 240px; font-size: 72px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .card-media { font-size: 42px; }
+  .card-actions { flex-direction: column; }
+  .slider { aspect-ratio: 16 / 10; }
+  .slide-demo, .slide-caption { padding-inline: 22px; }
+  .slider-btn { width: 34px; height: 34px; }
+  .toast-wrap { inset-inline: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- پس‌زمینه تصویر کالاها (بر اساس رنگ دسته) ---------- */
+.card-media,
+.ci-media,
+.p-media,
+.cat-tile .c-ico {
+  background: linear-gradient(140deg, hsl(var(--h, 220) 72% 95%), hsl(var(--h, 220) 58% 86%));
+}
+
+/* ---------- آیکون‌ها (خطی و یکدست) ---------- */
+.ico {
+  width: 1em; height: 1em; flex-shrink: 0;
+  fill: none; stroke: currentColor; stroke-width: 1.6;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.card-media, .ci-media, .p-media, .cat-tile .c-ico { color: hsl(var(--h, 220) 42% 30%); overflow: hidden; }
+.card-media img, .ci-media img, .p-media img { width: 100%; height: 100%; object-fit: cover; }
+.p-media img { object-fit: contain; }
+.empty .e-ico { color: var(--muted); }
+.s-ico-sm { display: grid; place-items: center; font-size: 18px; color: var(--muted); }
+.trust div { color: var(--lajvard); }
+
+/* ---------- جعبه «به‌زودی» (نظرات) ---------- */
+.soon-box {
+  display: flex; align-items: center; gap: 14px; padding: 20px 22px;
+  background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius);
+  color: var(--ink-2);
+}
+.soon-box > .ico { font-size: 28px; color: var(--muted); }
+.soon-box strong { display: block; font-size: 14px; color: var(--ink); }
+.soon-box span { font-size: 13px; color: var(--muted); }
+
+/* ---------- نتیجه پرداخت ---------- */
+.success.fail .s-ico { background: color-mix(in srgb, var(--anar) 14%, transparent); color: var(--anar); }
+.result-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+.result-note { max-width: 460px; margin: 14px auto 0; font-size: 12.5px; color: var(--muted); }
+
+  
+/* ---------- گالری، تعداد، روش ارسال ---------- */
+.enamad img { max-width: 130px; height: auto; background: #fff; border-radius: 10px; padding: 6px; }
+.brand-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.brand-mark.has-logo { background: transparent; box-shadow: none; }
+a.card-media { display: grid; }
+.card-title a { color: inherit; }
+.gallery { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.thumbs { display: flex; gap: 8px; flex-wrap: wrap; }
+.thumb-btn { width: 62px; height: 62px; border-radius: 10px; overflow: hidden; border: 2px solid var(--line); padding: 0; background: var(--surface); }
+.thumb-btn.on { border-color: var(--lajvard); }
+.thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
+.vat-note { font-size: 11.5px; color: var(--muted); margin: 6px 0 2px; }
+.buy-row .qty { margin: 0; }
+.ship-list { display: grid; gap: 8px; margin-top: 8px; }
+.ship-opt { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
+.ship-opt > span { flex: 1; min-width: 0; }
+.ship-opt strong { display: block; font-size: 13.5px; }
+.ship-opt small { display: block; color: var(--muted); font-size: 12px; }
+.ship-opt.sel { border-color: var(--lajvard); background: var(--surface-2); }
+.ship-opt.disabled { opacity: .55; background: var(--surface-2); cursor: not-allowed; filter: grayscale(1); }
+.tag-off { font-style: normal; font-size: 11px; background: var(--line); color: var(--muted); padding: 1px 8px; border-radius: 99px; margin-inline-start: 6px; }
+#seo-content { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.tag-inst { font-style: normal; font-size: 11px; background: #e3f4e9; color: #14733f; padding: 1px 8px; border-radius: 99px; margin-inline-start: 6px; font-weight: 700; }
+.ship-opt .pay-total { text-align: left; white-space: nowrap; }
+.ship-opt .pay-total small { display: block; color: var(--muted); font-weight: 400; font-size: 11px; }
+.brand-mark.has-logo { width: auto; height: auto; display: block; }
+.brand-mark.has-logo img { width: auto; max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+
+  <!-- ================= هدر ================= -->
+  <header class="header">
+    <div class="container header-main">
+      <a class="brand" href="#/">
+        <span class="brand-mark" id="brandMark">ت</span>
+        <span class="brand-text">
+          <strong class="brand-name">تجهیزات پزشکی حکیم</strong>
+          <span id="brandTagline">فروشگاه تخصصی تجهیزات پزشکی</span>
+        </span>
+      </a>
+
+      <div class="search">
+        <span class="search-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span>
+        <label class="sr-only" for="searchInput">جستجوی کالا</label>
+        <input id="searchInput" type="search" placeholder="نام کالا، برند یا دسته‌بندی را بنویسید…" autocomplete="off">
+        <ul class="suggest hidden" id="suggest"></ul>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="جستجو"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+        <button class="icon-btn" data-act="open-cart" aria-label="سبد خرید"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2 11h10l2-8H7"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="badge-count" id="cartCount">۰</span></button>
+      </div>
+    </div>
+
+    <nav class="nav-bar">
+      <ul class="container nav-list" id="navList"></ul>
+    </nav>
+  </header>
+
+  <!-- ================= محتوای صفحه ================= -->
+  <main id="app"><!--SEO_CONTENT--></main>
+
+  <!-- ================= فوتر ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4 class="brand-name">تجهیزات پزشکی حکیم</h4>
+        <p id="footerAbout"></p>
+        <div class="trust"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.5-3 8-7.5 9.5-4.5-1.5-7.5-5-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 10h4l3 3v3.5h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg></div></div>
+      </div>
+      <div>
+        <h4>دسته‌بندی‌ها</h4>
+        <ul id="footerCats"></ul>
+      </div>
+      <div>
+        <h4>نماد اعتماد</h4>
+        <div class="enamad"><a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=8895877&Code=Xclf32H3frTqNuH6dwclomWAtL7LSspN'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8895877&Code=Xclf32H3frTqNuH6dwclomWAtL7LSspN' alt='نماد اعتماد الکترونیکی' style='cursor:pointer' code='Xclf32H3frTqNuH6dwclomWAtL7LSspN'></a></div>
+      </div>
+      <div>
+        <h4>ارتباط با ما</h4>
+        <div id="footerContact"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> — <span id="copyright"></span>
+    </div>
+  </footer>
+
+  <!-- ================= سبد خرید کشویی ================= -->
+  <div class="drawer-backdrop" id="backdrop" data-act="close-cart"></div>
+  <aside class="drawer" id="drawer" aria-label="سبد خرید">
+    <div class="drawer-head">
+      <h3>سبد خرید شما</h3>
+      <button class="icon-btn" data-act="close-cart" aria-label="بستن سبد"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </aside>
+
+  <div class="toast-wrap" id="toasts"></div>
+
+  <!--BOOT-->
+  <script>
+/* =========================================================
+   داده‌ی نمایشی (حالت دمو)
+   تا وقتی بک‌اند در دسترس نباشد، همین کالاها و اسلایدها نشان داده می‌شوند.
+   وقتی بک‌اند فعال باشد، همه‌چیز از GET /api/bootstrap خوانده می‌شود.
+   ========================================================= */
+
+let CATEGORIES = [
+  { id: 'mobile',  name: 'موبایل و تبلت',        icon: 'phone', hue: 222 },
+  { id: 'laptop',  name: 'کامپیوتر و لپ‌تاپ',     icon: 'laptop', hue: 262 },
+  { id: 'home',    name: 'لوازم خانگی',           icon: 'washer', hue: 190 },
+  { id: 'fashion', name: 'مد و پوشاک',            icon: 'shirt', hue: 340 },
+  { id: 'beauty',  name: 'آرایشی و بهداشتی',      icon: 'bottle', hue: 300 },
+  { id: 'grocery', name: 'خواروبار و سوپرمارکت',  icon: 'basket', hue: 100 },
+  { id: 'sports',  name: 'ورزش و سفر',            icon: 'dumbbell', hue: 30  },
+  { id: 'book',    name: 'کتاب و لوازم‌التحریر',  icon: 'book', hue: 15  }
+];
+
+let PRODUCTS = [
+  /* ---------------- موبایل و تبلت ---------------- */
+  { id: 1001, cat: 'mobile', brand: 'سامسونگ',
+    title: 'گوشی موبایل سامسونگ Galaxy S24 Ultra ظرفیت ۵۱۲ گیگابایت',
+    price: 78900000, old: 84500000, stock: 9, sold: 3286,
+    desc: 'پرچم‌دار سامسونگ با نمایشگر ۶.۸ اینچی، قلم S Pen داخلی و دوربین ۲۰۰ مگاپیکسلی. مناسب کسانی که هم عکاسی حرفه‌ای می‌خواهند هم قدرت پردازش بالا.',
+    specs: { 'حافظه داخلی': '۵۱۲ گیگابایت', 'رم': '۱۲ گیگابایت', 'نمایشگر': '۶.۸ اینچ AMOLED', 'باتری': '۵۰۰۰ میلی‌آمپر', 'گارانتی': '۱۸ ماه شرکتی' } },
+
+  { id: 1002, cat: 'mobile', brand: 'شیائومی',
+    title: 'گوشی موبایل شیائومی Redmi Note 13 Pro ظرفیت ۲۵۶ گیگابایت',
+    price: 21450000, old: 23900000, stock: 34, sold: 9932,
+    desc: 'انتخاب محبوب بازار ایران در محدوده میان‌رده؛ دوربین ۲۰۰ مگاپیکسلی و شارژ سریع ۶۷ وات با قیمتی که خیال آدم را راحت می‌کند.',
+    specs: { 'حافظه داخلی': '۲۵۶ گیگابایت', 'رم': '۸ گیگابایت', 'نمایشگر': '۶.۶۷ اینچ AMOLED', 'باتری': '۵۱۰۰ میلی‌آمپر', 'گارانتی': '۱۸ ماه شرکتی' } },
+
+  { id: 1003, cat: 'mobile', brand: 'اپل',
+    title: 'گوشی موبایل اپل iPhone 15 Pro Max ظرفیت ۲۵۶ گیگابایت',
+    price: 112000000, old: 0, stock: 4, sold: 2449,
+    desc: 'بدنه تیتانیومی، تراشه A17 Pro و دوربین تله‌فوتو ۵ برابری. سنگین‌ترین انتخاب از نظر قیمت، سبک‌ترین از نظر وزن در خانواده پرو مکس.',
+    specs: { 'حافظه داخلی': '۲۵۶ گیگابایت', 'رم': '۸ گیگابایت', 'نمایشگر': '۶.۷ اینچ Super Retina XDR', 'تراشه': 'Apple A17 Pro', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 1004, cat: 'mobile', brand: 'نوکیا',
+    title: 'گوشی موبایل نوکیا 105 دو سیم‌کارت',
+    price: 1180000, old: 1350000, stock: 120, sold: 14586,
+    desc: 'ساده، مقاوم و با باتری چند روزه. برای تماس و پیامک و کارهایی که نمی‌خواهید حواس‌تان پرت شود.',
+    specs: { 'نمایشگر': '۱.۸ اینچ', 'باتری': '۸۰۰ میلی‌آمپر', 'سیم‌کارت': 'دو سیم‌کارت', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 1005, cat: 'mobile', brand: 'سامسونگ',
+    title: 'تبلت سامسونگ Galaxy Tab S9 FE ظرفیت ۱۲۸ گیگابایت',
+    price: 34800000, old: 37200000, stock: 12, sold: 1069,
+    desc: 'تبلت ۱۰.۹ اینچی با قلم S Pen همراه جعبه و بدنه ضدآب. برای یادداشت‌برداری کلاس و دیدن فیلم عالی است.',
+    specs: { 'حافظه داخلی': '۱۲۸ گیگابایت', 'رم': '۶ گیگابایت', 'نمایشگر': '۱۰.۹ اینچ', 'قلم': 'S Pen همراه', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 1006, cat: 'mobile', brand: 'اپل',
+    title: 'تبلت اپل iPad نسل دهم ظرفیت ۶۴ گیگابایت',
+    price: 32500000, old: 0, stock: 0, sold: 1789,
+    desc: 'آی‌پد استاندارد با تراشه A14 و پورت USB-C. انتخاب مطمئن برای مصرف روزمره و دانشجویی.',
+    specs: { 'حافظه داخلی': '۶۴ گیگابایت', 'نمایشگر': '۱۰.۹ اینچ Liquid Retina', 'تراشه': 'Apple A14', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 1007, cat: 'mobile', brand: 'شیائومی',
+    title: 'گوشی موبایل شیائومی POCO X6 Pro ظرفیت ۵۱۲ گیگابایت',
+    price: 27300000, old: 29800000, stock: 18, sold: 3905,
+    desc: 'تراشه Dimensity 8300 Ultra با کارایی نزدیک به پرچم‌داران و قیمت میان‌رده. گزینه اول گیمرهای صرفه‌جو.',
+    specs: { 'حافظه داخلی': '۵۱۲ گیگابایت', 'رم': '۱۲ گیگابایت', 'نمایشگر': '۶.۶۷ اینچ AMOLED ۱۲۰ هرتز', 'شارژ': '۶۷ وات', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 1008, cat: 'mobile', brand: 'سامسونگ',
+    title: 'گوشی موبایل سامسونگ Galaxy A15 ظرفیت ۱۲۸ گیگابایت',
+    price: 11900000, old: 12700000, stock: 46, sold: 7176,
+    desc: 'اقتصادی‌ترین راه رسیدن به نمایشگر AMOLED سامسونگ. برای دانش‌آموز و کاربر عادی کافی و بی‌دردسر است.',
+    specs: { 'حافظه داخلی': '۱۲۸ گیگابایت', 'رم': '۶ گیگابایت', 'نمایشگر': '۶.۵ اینچ AMOLED', 'باتری': '۵۰۰۰ میلی‌آمپر', 'گارانتی': '۱۸ ماه' } },
+
+  /* ---------------- کامپیوتر و لپ‌تاپ ---------------- */
+  { id: 2001, cat: 'laptop', brand: 'ایسوس',
+    title: 'لپ‌تاپ ایسوس VivoBook 15 پردازنده Core i5 نسل ۱۳',
+    price: 42000000, old: 45500000, stock: 21, sold: 1344,
+    desc: 'لپ‌تاپ سبک اداری و دانشجویی با ۱۶ گیگ رم و SSD نیم‌ترابایتی. برای برنامه‌نویسی و کارهای روزمره جواب می‌دهد.',
+    specs: { 'پردازنده': 'Core i5-1335U', 'رم': '۱۶ گیگابایت', 'حافظه': '۵۱۲ گیگ SSD', 'نمایشگر': '۱۵.۶ اینچ Full HD', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 2002, cat: 'laptop', brand: 'لنوو',
+    title: 'لپ‌تاپ گیمینگ لنوو IdeaPad Gaming 3 با RTX 3050',
+    price: 61500000, old: 66000000, stock: 7, sold: 1009,
+    desc: 'کارت گرافیک RTX 3050 و صفحه ۱۲۰ هرتز برای بازی و رندر. سیستم خنک‌کننده‌اش زیر بار سنگین جان می‌دهد.',
+    specs: { 'پردازنده': 'Ryzen 5 6600H', 'گرافیک': 'RTX 3050 ۶ گیگ', 'رم': '۱۶ گیگابایت', 'حافظه': '۱ ترابایت SSD', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 2003, cat: 'laptop', brand: 'اپل',
+    title: 'لپ‌تاپ اپل MacBook Air 13 اینچ تراشه M2',
+    price: 89000000, old: 0, stock: 5, sold: 1888,
+    desc: 'بی‌صدا، بدون فن و با باتری تا ۱۸ ساعت. اگر کارتان طراحی یا برنامه‌نویسی است، این لپ‌تاپ سال‌ها همراه‌تان می‌ماند.',
+    specs: { 'تراشه': 'Apple M2', 'رم': '۸ گیگابایت', 'حافظه': '۲۵۶ گیگ SSD', 'نمایشگر': '۱۳.۶ اینچ Liquid Retina', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 2004, cat: 'laptop', brand: 'اچ‌پی',
+    title: 'لپ‌تاپ اچ‌پی Victus 16 با RTX 4060',
+    price: 74200000, old: 79900000, stock: 6, sold: 660,
+    desc: 'نمایشگر ۱۶ اینچی ۱۴۴ هرتز و گرافیک RTX 4060؛ برای بازی‌های سنگین امروز و دو سه سال آینده ساخته شده.',
+    specs: { 'پردازنده': 'Core i7-13700H', 'گرافیک': 'RTX 4060 ۸ گیگ', 'رم': '۱۶ گیگابایت', 'حافظه': '۱ ترابایت SSD', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 2005, cat: 'laptop', brand: 'ال‌جی',
+    title: 'مانیتور گیمینگ ال‌جی UltraGear 27 اینچ ۱۶۵ هرتز',
+    price: 23800000, old: 25400000, stock: 15, sold: 887,
+    desc: 'پنل IPS با نرخ نوسازی ۱۶۵ هرتز و زمان پاسخ ۱ میلی‌ثانیه. رنگ‌های دقیق برای طراحی، سرعت کافی برای بازی.',
+    specs: { 'اندازه': '۲۷ اینچ', 'رزولوشن': 'QHD ۲۵۶۰×۱۴۴۰', 'نرخ نوسازی': '۱۶۵ هرتز', 'پنل': 'IPS', 'گارانتی': '۲۴ ماه' } },
+
+  { id: 2006, cat: 'laptop', brand: 'ردراگون',
+    title: 'کیبورد مکانیکی گیمینگ ردراگون K552 با سوییچ آبی',
+    price: 2650000, old: 3100000, stock: 58, sold: 4922,
+    desc: 'بدنه فلزی، کلیدهای مکانیکی پرصدا و نور پس‌زمینه قرمز. برای تایپ طولانی و بازی هر دو مناسب است.',
+    specs: { 'نوع سوییچ': 'مکانیکی آبی', 'اتصال': 'USB با سیم', 'چیدمان': 'TKL ۸۷ کلید', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 2007, cat: 'laptop', brand: 'لاجیتک',
+    title: 'ماوس گیمینگ لاجیتک G102 LightSync',
+    price: 1390000, old: 1550000, stock: 90, sold: 10665,
+    desc: 'سنسور ۸۰۰۰ DPI و نورپردازی RGB با قیمت منطقی. یکی از پرفروش‌ترین ماوس‌های بازار.',
+    specs: { 'حساسیت': 'تا ۸۰۰۰ DPI', 'کلیدها': '۶ کلید قابل برنامه‌ریزی', 'اتصال': 'باسیم', 'گارانتی': '۲۴ ماه' } },
+
+  { id: 2008, cat: 'laptop', brand: 'وسترن دیجیتال',
+    title: 'هارد اکسترنال وسترن دیجیتال Elements ظرفیت ۲ ترابایت',
+    price: 4850000, old: 5300000, stock: 27, sold: 5746,
+    desc: 'پشتیبان‌گیری ساده و قابل اعتماد با USB 3.0. بدون نیاز به آداپتور برق کار می‌کند.',
+    specs: { 'ظرفیت': '۲ ترابایت', 'رابط': 'USB 3.0', 'اندازه': '۲.۵ اینچ', 'گارانتی': '۱۲ ماه' } },
+
+  /* ---------------- لوازم خانگی ---------------- */
+  { id: 3001, cat: 'home', brand: 'امرسان',
+    title: 'یخچال فریزر امرسان ۲۲ فوت مدل BFN22D',
+    price: 48700000, old: 52000000, stock: 11, sold: 2096,
+    desc: 'نوفراست با فضای داخلی بزرگ و مصرف انرژی کلاس A. تولید داخل با قطعات در دسترس برای سرویس.',
+    specs: { 'ظرفیت': '۲۲ فوت', 'سیستم': 'نوفراست', 'رنگ': 'سفید / سیلور', 'مصرف انرژی': 'کلاس A', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 3002, cat: 'home', brand: 'اسنوا',
+    title: 'ماشین لباسشویی اسنوا ۸ کیلویی مدل SWM-84518',
+    price: 39900000, old: 43500000, stock: 14, sold: 2935,
+    desc: 'دور موتور ۱۲۰۰ و برنامه شست‌وشوی سریع ۱۵ دقیقه‌ای. صدای کم و بدنه ضدلرزش.',
+    specs: { 'ظرفیت': '۸ کیلوگرم', 'دور موتور': '۱۲۰۰ RPM', 'برنامه‌ها': '۱۶ برنامه', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 3003, cat: 'home', brand: 'ال‌جی',
+    title: 'تلویزیون ال‌جی ۵۵ اینچ 4K UHD مدل UR78',
+    price: 52300000, old: 56800000, stock: 8, sold: 2449,
+    desc: 'تصویر ۴K با پردازشگر α5 و سیستم عامل webOS. اپلیکیشن‌های پخش را بدون دستگاه اضافه اجرا می‌کند.',
+    specs: { 'اندازه': '۵۵ اینچ', 'رزولوشن': '4K UHD', 'سیستم عامل': 'webOS', 'اتصال': 'وای‌فای و بلوتوث', 'گارانتی': '۲۴ ماه' } },
+
+  { id: 3004, cat: 'home', brand: 'پارس خزر',
+    title: 'جاروبرقی پارس خزر ۲۰۰۰ وات مدل VC-2000',
+    price: 6450000, old: 7100000, stock: 33, sold: 1750,
+    desc: 'قدرت مکش بالا با فیلتر HEPA و مخزن قابل شست‌وشو. سبک و مناسب آپارتمان.',
+    specs: { 'توان': '۲۰۰۰ وات', 'فیلتر': 'HEPA', 'مخزن': '۲.۵ لیتر', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 3005, cat: 'home', brand: 'سامسونگ',
+    title: 'مایکروویو سامسونگ ۲۸ لیتری با گریل',
+    price: 18900000, old: 20500000, stock: 10, sold: 1009,
+    desc: 'پخت سریع با پوشش داخلی سرامیکی که تمیز کردنش راحت است. حالت گریل برای برشته کردن.',
+    specs: { 'ظرفیت': '۲۸ لیتر', 'توان': '۹۰۰ وات', 'گریل': 'دارد', 'گارانتی': '۱۲ ماه' } },
+
+  { id: 3006, cat: 'home', brand: 'فیلیپس',
+    title: 'آبمیوه‌گیری فیلیپس مدل HR1855',
+    price: 7300000, old: 0, stock: 19, sold: 1331,
+    desc: 'فناوری QuickClean که تمیز کردن را به یک دقیقه می‌رساند. برای صبحانه‌های عجله‌ای عالی است.',
+    specs: { 'توان': '۶۵۰ وات', 'مخزن': '۱ لیتر', 'جنس تیغه': 'استیل ضدزنگ', 'گارانتی': '۲۴ ماه' } },
+
+  { id: 3007, cat: 'home', brand: 'پارس خزر',
+    title: 'پلوپز پارس خزر ۸ نفره مدل DMC-181',
+    price: 4120000, old: 4600000, stock: 25, sold: 2610,
+    desc: 'ته‌دیگ برشته با دیگ نچسب دولایه و تایمر خودکار. برای خانواده‌های چهار تا شش نفره اندازه است.',
+    specs: { 'ظرفیت': '۸ نفره', 'توان': '۷۰۰ وات', 'دیگ': 'نچسب دولایه', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 3008, cat: 'home', brand: 'گری',
+    title: 'کولر گازی گری ۱۲۰۰۰ اینورتر مدل Fresh',
+    price: 68000000, old: 72500000, stock: 3, sold: 772,
+    desc: 'اینورتر با مصرف برق پایین و کارکرد تا دمای ۵۵ درجه. برای اتاق‌های تا ۲۰ متر مناسب است.',
+    specs: { 'ظرفیت': '۱۲۰۰۰ BTU', 'نوع': 'اینورتر سرد و گرم', 'گاز': 'R410', 'گارانتی': '۶۰ ماه کمپرسور' } },
+
+  /* ---------------- مد و پوشاک ---------------- */
+  { id: 4001, cat: 'fashion', brand: 'نایک',
+    title: 'کفش ورزشی مردانه نایک Air Zoom Pegasus',
+    price: 8900000, old: 9800000, stock: 22, sold: 1648,
+    desc: 'کفش دویدن با کفی Zoom Air و رویه مش تنفسی. برای پیاده‌روی طولانی هم راحت است.',
+    specs: { 'جنس رویه': 'مش', 'کفی': 'Zoom Air', 'سایزبندی': '۴۰ تا ۴۵', 'کاربرد': 'دویدن و پیاده‌روی' } },
+
+  { id: 4002, cat: 'fashion', brand: 'ال‌سی وایکیکی',
+    title: 'تی‌شرت نخی مردانه یقه گرد ساده',
+    price: 690000, old: 850000, stock: 140, sold: 4878,
+    desc: 'نخ پنبه‌ای درجه یک با دوخت تمیز؛ بعد از چند بار شست‌وشو فرم خودش را نگه می‌دارد.',
+    specs: { 'جنس': '۱۰۰٪ پنبه', 'یقه': 'گرد', 'سایزبندی': 'S تا XXL', 'رنگ‌بندی': '۶ رنگ' } },
+
+  { id: 4003, cat: 'fashion', brand: 'ایرانی',
+    title: 'مانتو اداری زنانه جلوبسته پارچه کرپ',
+    price: 1850000, old: 2200000, stock: 37, sold: 1113,
+    desc: 'برش ساده و رسمی با پارچه کرپ که چروک نمی‌شود. مناسب محیط اداری و دانشگاه.',
+    specs: { 'جنس': 'کرپ کش', 'فرم': 'جلوبسته', 'سایزبندی': '۳۶ تا ۵۰', 'رنگ‌بندی': '۴ رنگ' } },
+
+  { id: 4004, cat: 'fashion', brand: 'ال‌سی وایکیکی',
+    title: 'کاپشن زمستانی مردانه ضدآب کلاه‌دار',
+    price: 3400000, old: 3950000, stock: 16, sold: 926,
+    desc: 'لایه داخلی گرم و رویه ضدآب برای زمستان شهرهای سردسیر. کلاهش جدا می‌شود.',
+    specs: { 'جنس رویه': 'پلی‌استر ضدآب', 'آستر': 'الیاف گرم', 'سایزبندی': 'M تا XXL', 'فصل': 'پاییز و زمستان' } },
+
+  { id: 4005, cat: 'fashion', brand: 'چرم مشهد',
+    title: 'کیف دستی زنانه چرم طبیعی',
+    price: 2150000, old: 0, stock: 9, sold: 569,
+    desc: 'چرم طبیعی گاوی با دوخت دست و آستر پارچه‌ای. با گذشت زمان رنگش خوش‌حالت‌تر می‌شود.',
+    specs: { 'جنس': 'چرم طبیعی', 'ابعاد': '۳۰×۲۲ سانتی‌متر', 'بند': 'دستی و رودوشی', 'رنگ‌بندی': '۳ رنگ' } },
+
+  { id: 4006, cat: 'fashion', brand: 'ایرانی',
+    title: 'شلوار جین مردانه جذب مدل کلاسیک',
+    price: 1290000, old: 1490000, stock: 64, sold: 2551,
+    desc: 'جین کشی با فرم جذب ملایم که راحتی نشستن طولانی را می‌گیرد. رنگ‌ثابت است.',
+    specs: { 'جنس': 'جین کشی', 'فرم': 'جذب', 'سایزبندی': '۲۹ تا ۳۸', 'رنگ': 'آبی تیره' } },
+
+  { id: 4007, cat: 'fashion', brand: 'ایرانی',
+    title: 'شال نخی زنانه طرح‌دار',
+    price: 480000, old: 620000, stock: 88, sold: 1937,
+    desc: 'نخ سبک و خنک برای فصل گرم، با طرح‌های متنوع که روی مانتوی ساده می‌نشیند.',
+    specs: { 'جنس': 'نخ', 'ابعاد': '۱۸۰×۷۰ سانتی‌متر', 'طرح‌بندی': '۸ طرح', 'فصل': 'بهار و تابستان' } },
+
+  { id: 4008, cat: 'fashion', brand: 'کاسیو',
+    title: 'ساعت مچی مردانه کاسیو مدل Edifice',
+    price: 3950000, old: 4400000, stock: 13, sold: 1045,
+    desc: 'بند فولادی، مقاوم تا ۱۰۰ متر عمق و کرنومتر. ساعتی که هم با کت می‌خورد هم با تی‌شرت.',
+    specs: { 'جنس بند': 'استیل', 'مقاومت آب': '۱۰۰ متر', 'نوع موتور': 'کوارتز', 'گارانتی': '۲۴ ماه' } },
+
+  /* ---------------- آرایشی و بهداشتی ---------------- */
+  { id: 5001, cat: 'beauty', brand: 'دیور',
+    title: 'عطر مردانه دیور Sauvage حجم ۱۰۰ میلی‌لیتر',
+    price: 12800000, old: 14200000, stock: 6, sold: 3432,
+    desc: 'رایحه تند و خنک با ماندگاری بالا؛ یکی از پرفروش‌ترین عطرهای مردانه دنیا.',
+    specs: { 'حجم': '۱۰۰ میلی‌لیتر', 'گروه بویایی': 'تند و چوبی', 'ماندگاری': 'بالا', 'اصالت': 'اورجینال با کد رهگیری' } },
+
+  { id: 5002, cat: 'beauty', brand: 'سراوی',
+    title: 'کرم مرطوب‌کننده سراوی Moisturizing Cream حجم ۴۵۴ گرم',
+    price: 1450000, old: 1690000, stock: 42, sold: 7446,
+    desc: 'با سرامید و هیالورونیک اسید برای پوست خشک. بدون عطر و مناسب پوست حساس.',
+    specs: { 'حجم': '۴۵۴ گرم', 'نوع پوست': 'خشک و حساس', 'ترکیبات': 'سرامید، هیالورونیک اسید', 'ساخت': 'آمریکا' } },
+
+  { id: 5003, cat: 'beauty', brand: 'وی‌شی',
+    title: 'شامپو ضدریزش وی‌شی Dercos حجم ۲۰۰ میلی‌لیتر',
+    price: 2300000, old: 0, stock: 20, sold: 1604,
+    desc: 'تقویت‌کننده ریشه مو با آمینکسیل، مناسب استفاده روزانه در کنار درمان ریزش.',
+    specs: { 'حجم': '۲۰۰ میلی‌لیتر', 'نوع مو': 'همه انواع', 'ماده مؤثر': 'آمینکسیل', 'ساخت': 'فرانسه' } },
+
+  { id: 5004, cat: 'beauty', brand: 'فیلیپس',
+    title: 'ماشین اصلاح صورت فیلیپس سری ۵۰۰۰ مدل S5466',
+    price: 5600000, old: 6200000, stock: 17, sold: 1271,
+    desc: 'تیغه‌های خودتیزشونده و اصلاح خشک و مرطوب. یک بار شارژ برای دو هفته اصلاح کافی است.',
+    specs: { 'نوع': 'گردان سه‌تیغه', 'شارژ': 'تا ۶۰ دقیقه کارکرد', 'قابلیت': 'اصلاح خشک و مرطوب', 'گارانتی': '۲۴ ماه' } },
+
+  { id: 5005, cat: 'beauty', brand: 'میبلین',
+    title: 'رژ لب مایع میبلین SuperStay Matte Ink',
+    price: 890000, old: 1050000, stock: 55, sold: 3986,
+    desc: 'ماندگاری تا ۱۶ ساعت با بافت مات و سبک. روی لب سنگینی نمی‌کند.',
+    specs: { 'بافت': 'مات', 'ماندگاری': 'تا ۱۶ ساعت', 'حجم': '۵ میلی‌لیتر', 'رنگ‌بندی': '۱۲ رنگ' } },
+
+  { id: 5006, cat: 'beauty', brand: 'لافارر',
+    title: 'کرم ضدآفتاب لافارر SPF50 بدون رنگ',
+    price: 1120000, old: 1290000, stock: 61, sold: 5400,
+    desc: 'فاقد چربی و مناسب پوست‌های چرب و مستعد جوش. زیر آرایش هم به‌خوبی می‌نشیند.',
+    specs: { 'SPF': '۵۰', 'نوع پوست': 'چرب و مختلط', 'حجم': '۵۰ میلی‌لیتر', 'ساخت': 'ایران' } },
+
+  /* ---------------- خواروبار و سوپرمارکت ---------------- */
+  { id: 6001, cat: 'grocery', brand: 'هاشمی',
+    title: 'برنج ایرانی هاشمی درجه یک بسته ۱۰ کیلوگرمی',
+    price: 2950000, old: 3200000, stock: 76, sold: 8887,
+    desc: 'برنج معطر گیلان با پخت قدکشیده. بسته‌بندی امسال با تاریخ درج‌شده روی بسته.',
+    specs: { 'وزن': '۱۰ کیلوگرم', 'نوع': 'هاشمی درجه یک', 'منطقه': 'گیلان', 'بسته‌بندی': 'کیسه سه‌لایه' } },
+
+  { id: 6002, cat: 'grocery', brand: 'لادن',
+    title: 'روغن سرخ‌کردنی لادن حجم ۱.۸ لیتر',
+    price: 385000, old: 0, stock: 210, sold: 3354,
+    desc: 'مقاوم در برابر حرارت بالا و مناسب سرخ‌کردن مکرر. بدون روغن پالم.',
+    specs: { 'حجم': '۱.۸ لیتر', 'نوع': 'سرخ‌کردنی', 'بسته‌بندی': 'بطری پت' } },
+
+  { id: 6003, cat: 'grocery', brand: 'احمد',
+    title: 'چای سیاه احمد عطری بسته ۵۰۰ گرمی',
+    price: 720000, old: 810000, stock: 130, sold: 5730,
+    desc: 'چای سیلان با عطر ارل‌گری و رنگ‌دهی بالا. برای چای صبح خانه و دفتر.',
+    specs: { 'وزن': '۵۰۰ گرم', 'نوع': 'سیاه عطری', 'مبدأ': 'سیلان' } },
+
+  { id: 6004, cat: 'grocery', brand: 'کامور',
+    title: 'قند شکسته کامور بسته ۵ کیلوگرمی',
+    price: 690000, old: 750000, stock: 95, sold: 2275,
+    desc: 'قند سفید شکسته با اندازه یکدست و بسته‌بندی بهداشتی.',
+    specs: { 'وزن': '۵ کیلوگرم', 'نوع': 'شکسته', 'بسته‌بندی': 'سلفون حرارتی' } },
+
+  { id: 6005, cat: 'grocery', brand: 'زر ماکارون',
+    title: 'ماکارونی زر ماکارون قطر ۱.۲ بسته ۷۰۰ گرمی',
+    price: 118000, old: 0, stock: 300, sold: 4321,
+    desc: 'از سمولینای گندم دوروم؛ موقع پخت وا نمی‌رود.',
+    specs: { 'وزن': '۷۰۰ گرم', 'قطر': '۱.۲ میلی‌متر', 'جنس': 'گندم دوروم' } },
+
+  { id: 6006, cat: 'grocery', brand: 'سبلان',
+    title: 'عسل طبیعی سبلان بسته ۱ کیلوگرمی',
+    price: 1480000, old: 1650000, stock: 48, sold: 1906,
+    desc: 'عسل چندگیاه دامنه سبلان با ساکارز پایین و برگه آزمایش همراه محصول.',
+    specs: { 'وزن': '۱ کیلوگرم', 'نوع': 'چندگیاه', 'منطقه': 'اردبیل', 'ساکارز': 'زیر ۳ درصد' } },
+
+  /* ---------------- ورزش و سفر ---------------- */
+  { id: 7001, cat: 'sports', brand: 'اورلورد',
+    title: 'دوچرخه کوهستان اورلورد سایز ۲۷.۵ با ۲۱ سرعت',
+    price: 24500000, old: 27000000, stock: 8, sold: 770,
+    desc: 'بدنه آلومینیومی سبک، دنده شیمانو و ترمز دیسکی. برای مسیرهای خاکی و آسفالت هر دو.',
+    specs: { 'سایز طوقه': '۲۷.۵ اینچ', 'دنده': '۲۱ سرعت شیمانو', 'ترمز': 'دیسکی', 'جنس بدنه': 'آلومینیوم' } },
+
+  { id: 7002, cat: 'sports', brand: 'پروتئوس',
+    title: 'تردمیل خانگی پروتئوس موتور ۲.۵ اسب بخار',
+    price: 62000000, old: 68000000, stock: 4, sold: 463,
+    desc: 'تاشو با سطح دویدن پهن و شیب برقی. برای خانه‌هایی که جای زیادی ندارند طراحی شده.',
+    specs: { 'موتور': '۲.۵ اسب بخار', 'حداکثر وزن': '۱۲۰ کیلوگرم', 'سرعت': 'تا ۱۶ کیلومتر بر ساعت', 'گارانتی': '۱۸ ماه' } },
+
+  { id: 7003, cat: 'sports', brand: 'دیوتر',
+    title: 'کوله‌پشتی کوهنوردی دیوتر ۴۵ لیتری',
+    price: 3600000, old: 4100000, stock: 23, sold: 1001,
+    desc: 'سیستم تهویه پشتی و کمربند باربر که وزن را از شانه به کمر منتقل می‌کند. مناسب سفرهای دو تا سه روزه.',
+    specs: { 'حجم': '۴۵ لیتر', 'جنس': 'پلی‌استر ضدپارگی', 'وزن': '۱.۴ کیلوگرم', 'ضدآب': 'دارای روکش باران' } },
+
+  { id: 7004, cat: 'sports', brand: 'ایرانی',
+    title: 'مت یوگا ضدلغزش ضخامت ۸ میلی‌متر',
+    price: 950000, old: 1150000, stock: 70, sold: 2111,
+    desc: 'سطح ضدلغزش دو رو و ضخامت مناسب برای زانو. جمع‌شونده با بند حمل.',
+    specs: { 'ضخامت': '۸ میلی‌متر', 'ابعاد': '۱۸۳×۶۱ سانتی‌متر', 'جنس': 'NBR', 'همراه': 'بند حمل' } },
+
+  { id: 7005, cat: 'sports', brand: 'آدیداس',
+    title: 'توپ فوتبال آدیداس سایز ۵ دوخت ماشینی',
+    price: 1750000, old: 0, stock: 40, sold: 1570,
+    desc: 'رویه TPU مقاوم برای چمن و زمین سخت. باد آن به‌خوبی می‌ماند.',
+    specs: { 'سایز': '۵', 'جنس': 'TPU', 'دوخت': 'ماشینی', 'کاربرد': 'چمن و سالن' } },
+
+  { id: 7006, cat: 'sports', brand: 'کله‌گاوی',
+    title: 'چادر مسافرتی ۴ نفره ضدآب دو پوش',
+    price: 6900000, old: 7600000, stock: 12, sold: 694,
+    desc: 'دو پوش با کف ضدآب و اسکلت فایبرگلاس. برپا کردنش با دو نفر پنج دقیقه طول می‌کشد.',
+    specs: { 'ظرفیت': '۴ نفره', 'ضدآب': '۳۰۰۰ میلی‌متر', 'اسکلت': 'فایبرگلاس', 'وزن': '۴.۲ کیلوگرم' } },
+
+  /* ---------------- کتاب و لوازم‌التحریر ---------------- */
+  { id: 8001, cat: 'book', brand: 'نشر ققنوس',
+    title: 'کتاب ملت عشق اثر الیف شافاک',
+    price: 320000, old: 380000, stock: 85, sold: 13364,
+    desc: 'رمان پرفروش سال‌های اخیر درباره شمس و مولانا، با ترجمه‌ای روان.',
+    specs: { 'نویسنده': 'الیف شافاک', 'ناشر': 'ققنوس', 'تعداد صفحه': '۵۱۲', 'جلد': 'شومیز' } },
+
+  { id: 8002, cat: 'book', brand: 'نشر نگاه نوین',
+    title: 'کتاب اثر مرکب اثر دارن هاردی',
+    price: 245000, old: 0, stock: 110, sold: 8476,
+    desc: 'کتاب کوتاه و کاربردی درباره اینکه عادت‌های کوچک روزانه چطور نتیجه بزرگ می‌سازند.',
+    specs: { 'نویسنده': 'دارن هاردی', 'موضوع': 'موفقیت و عادت‌سازی', 'تعداد صفحه': '۲۰۸', 'جلد': 'شومیز' } },
+
+  { id: 8003, cat: 'book', brand: 'پاپکو',
+    title: 'دفتر ۱۰۰ برگ سیمی پاپکو طرح کلاسیک',
+    price: 145000, old: 175000, stock: 150, sold: 2595,
+    desc: 'کاغذ ۷۰ گرمی که خودکار پشتش نمی‌زند و سیم مقاوم. مناسب کلاس و جلسه.',
+    specs: { 'تعداد برگ': '۱۰۰', 'قطع': 'A4', 'صحافی': 'سیمی', 'گرماژ کاغذ': '۷۰ گرم' } },
+
+  { id: 8004, cat: 'book', brand: 'کیان',
+    title: 'خودکار کیان بسته ۱۲ عددی آبی',
+    price: 210000, old: 0, stock: 200, sold: 3692,
+    desc: 'نوشتار یکدست و جوهر پرحجم. انتخاب همیشگی مدرسه و اداره.',
+    specs: { 'تعداد': '۱۲ عدد', 'رنگ جوهر': 'آبی', 'ضخامت نوک': '۰.۷ میلی‌متر' } },
+
+  { id: 8005, cat: 'book', brand: 'نشر امیرکبیر',
+    title: 'کتاب صد سال تنهایی اثر گابریل گارسیا مارکز',
+    price: 410000, old: 470000, stock: 47, sold: 7462,
+    desc: 'شاهکار رئالیسم جادویی و روایت شش نسل از خانواده بوئندیا در ماکوندو.',
+    specs: { 'نویسنده': 'گابریل گارسیا مارکز', 'ناشر': 'امیرکبیر', 'تعداد صفحه': '۴۵۶', 'جلد': 'گالینگور' } },
+
+  { id: 8006, cat: 'book', brand: 'فابر کاستل',
+    title: 'مداد رنگی فابر کاستل ۲۴ رنگ جعبه فلزی',
+    price: 1250000, old: 1420000, stock: 38, sold: 2873,
+    desc: 'رنگ‌دهی قوی و مغز مقاوم که زود نمی‌شکند. جعبه فلزی برای نگهداری طولانی.',
+    specs: { 'تعداد رنگ': '۲۴', 'جعبه': 'فلزی', 'نوع مغز': 'نرم رنگ‌دهی بالا', 'ساخت': 'آلمان' } }
+];
+
+/* اسلایدهای نمایشی (در حالت بک‌اند از پنل مدیریت می‌آیند) */
+const DEMO_SLIDES = [
+  { image: '', title: 'اسلاید نمایشی ۱', subtitle: 'پس از اتصال بک‌اند، تصویر اسلایدها از پنل مدیریت خوانده می‌شود.', link: '#/products', hue: 222 },
+  { image: '', title: 'اسلاید نمایشی ۲', subtitle: 'اندازه پیشنهادی تصویر: ۱۶۰۰ در ۶۰۰ پیکسل.', link: '#/products', hue: 262 },
+  { image: '', title: 'اسلاید نمایشی ۳', subtitle: 'هر اسلاید می‌تواند به یک صفحه یا دسته‌بندی لینک شود.', link: '#/products', hue: 190 }
+];
+
+/* آیکون‌های خطی و یکدست */
+const ICONS = {
+  'phone': '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',
+  'laptop': '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2.5 19h19"/>',
+  'washer': '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6.5h2"/>',
+  'shirt': '<path d="M8.5 3 3 6l2 4 2.5-1V20h9V9l2.5 1 2-4-5.5-3a3.5 3.5 0 0 1-7 0z"/>',
+  'bottle': '<path d="M10 2.5h4V6h-4z"/><path d="M8 9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v10.5a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z"/><path d="M8 13h8"/>',
+  'basket': '<path d="M3 9h18l-1.8 10a2 2 0 0 1-2 1.7H6.8a2 2 0 0 1-2-1.7z"/><path d="M8 9l3-5M16 9l-3-5"/>',
+  'dumbbell': '<path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/>',
+  'book': '<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/>',
+  'box': '<path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/>',
+  'search': '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+  'cart': '<path d="M3 4h2.5l2 11h10l2-8H7"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/>',
+  'close': '<path d="M6 6l12 12M18 6 6 18"/>',
+  'truck': '<path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 10h4l3 3v3.5h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+  'shield': '<path d="M12 3l7.5 3v5.5c0 4.5-3 8-7.5 9.5-4.5-1.5-7.5-5-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/>',
+  'card': '<rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/>',
+  'refresh': '<path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/>',
+  'lock': '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+  'headset': '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4" height="6" rx="1.5"/><rect x="17" y="13.5" width="4" height="6" rx="1.5"/>',
+  'check': '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  'compass': '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+  'chev-l': '<path d="M15 5l-7 7 7 7"/>',
+  'chev-r': '<path d="M9 5l7 7-7 7"/>',
+  'message': '<path d="M4 5.5h16v10H10l-4.5 3.5v-3.5H4z"/>',
+  'alert': '<path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.5v.01"/>'
+};
+const ico = (name) => '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[name] || ICONS.box) + '</svg>';
+
+/* =========================================================
+   app.js — منطق فروشگاه تجهیزات پزشکی حکیم
+   بدون فریم‌ورک، بدون بیلد. فقط جاوااسکریپت خالص.
+   ========================================================= */
+(function () {
+  'use strict';
+
+  /* ---------------------------------------------------------
+     ۰) تنظیمات کلی
+     در حالت بک‌اند، مقدارها از settings سرور جایگزین می‌شوند.
+     --------------------------------------------------------- */
+  const CONFIG = {
+    brand: 'تجهیزات پزشکی حکیم',
+    tagline: 'فروشگاه تخصصی تجهیزات پزشکی',
+    phone: '۰۲۱-۹۱۰۰۰۰۰۰',
+    email: '',
+    perPage: 12,
+    vatPercent: 10,             // درصد مالیات بر ارزش افزوده
+    logo: '', logoHeight: 48, favicon: '',
+    gateways: [{ id: 'zibal', name: 'پرداخت آنلاین', desc: 'پرداخت امن با تمام کارت‌های بانکی', installment: false, percent: 0, tag: '' }],
+    address: '', workHours: '', contactText: '', footerText: '', copyright: '',
+    shippingMethods: [],
+    apiBase: window.HAKIM_API || '/api',  // آدرس بک‌اند
+    apiTimeout: 3500            // مهلت پاسخ بک‌اند (میلی‌ثانیه)؛ بعد از آن حالت نمایشی
+  };
+
+  /* ---------------------------------------------------------
+     ۱) ابزارهای کمکی
+     --------------------------------------------------------- */
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.prototype.slice.call((root || document).querySelectorAll(sel));
+
+  const memoryStore = {};
+  const store = {
+    get(key) {
+      try { const v = localStorage.getItem(key); return v === null ? (memoryStore[key] || null) : v; }
+      catch (e) { return memoryStore[key] || null; }
+    },
+    set(key, val) {
+      memoryStore[key] = val;
+      try { localStorage.setItem(key, val); } catch (e) { /* حالت مهمان */ }
+    }
+  };
+  function readJSON(key, fallback) {
+    try { const raw = store.get(key); return raw ? JSON.parse(raw) : fallback; }
+    catch (e) { return fallback; }
+  }
+  const saveJSON = (key, val) => store.set(key, JSON.stringify(val));
+
+  const fa = (n) => Number(n || 0).toLocaleString('fa-IR');
+  const faDigits = (s) => String(s).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);   // بدون جداکننده هزارگان (کد سفارش و کد کالا)
+  const toman = (n) => fa(n) + ' تومان';
+  const esc = (s) => String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+  const catById = (id) => CATEGORIES.find((c) => c.id === id) || null;
+  const productById = (id) => PRODUCTS.find((p) => p.id === Number(id)) || null;
+  const offPercent = (p) => (p.old && p.old > p.price) ? Math.round((1 - p.price / p.old) * 100) : 0;
+
+
+  /* مسیریابی: روی سرور آدرس‌های تمیز (/product/12)، و با باز کردن مستقیم فایل (file://) آدرس با # */
+  const HASH_MODE = location.protocol === 'file:';
+  function routeUrl() { return HASH_MODE ? (location.hash.slice(1) || '/') : (location.pathname + location.search); }
+  function currentPath() { return (routeUrl().split('?')[0] || '/').replace(/(.)\/$/, '$1'); }
+  function go(to) {
+    if (HASH_MODE) { location.hash = '#' + to; return; }
+    history.pushState({}, '', to);
+    router();
+  }
+  function slugify(s) {
+    return String(s).replace(/[^\u0600-\u06FFa-zA-Z0-9\s-]+/g, '').trim().replace(/\s+/g, '-').slice(0, 60);
+  }
+  const productHref = (p) => '#/product/' + p.id + '/' + encodeURIComponent(slugify(p.title));
+
+  /* ---------------------------------------------------------
+     ۱‌ب) ارتباط با بک‌اند
+     --------------------------------------------------------- */
+  function api(path, options) {
+    const ctrl = new AbortController();
+    // بارگذاری اولیه سریع جواب می‌دهد (۳٫۵ ثانیه، بعد حالت نمایشی)؛ ثبت سفارش و درگاه‌ها ممکن است چند ثانیه طول بکشند
+    const limit = ((options && options.method === 'POST') ? 60000 : (path.indexOf('/gateways') === 0 ? 20000 : CONFIG.apiTimeout));
+    const timer = setTimeout(() => ctrl.abort(), limit);
+    const opts = Object.assign({ headers: { 'Accept': 'application/json' } }, options || {}, { signal: ctrl.signal });
+    return fetch(CONFIG.apiBase + path, opts).then((res) => {
+      clearTimeout(timer);
+      return res.json().catch(() => ({})).then((data) => {
+        if (!res.ok) {
+          const err = new Error((data && data.message) || 'خطا در ارتباط با سرور');
+          err.status = res.status; err.data = data || {};
+          throw err;
+        }
+        return data;
+      });
+    }, (err) => {
+      clearTimeout(timer);
+      if (err && err.name === 'AbortError') throw new Error('پاسخ سرور طول کشید. دوباره تلاش کنید.');
+      throw err;
+    });
+  }
+
+  function normalizeProduct(p, i) {
+    return {
+      id: Number(p.id), cat: p.cat || '', brand: p.brand || '', sku: p.sku || '',
+      title: String(p.title || ''), desc: String(p.desc || ''),
+      price: Number(p.price) || 0, old: Number(p.old) || 0,
+      stock: Number(p.stock) || 0, weight: Number(p.weight) || 0,
+      image: p.image || '', images: Array.isArray(p.images) ? p.images : (p.image ? [p.image] : []),
+      specs: (p.specs && typeof p.specs === 'object') ? p.specs : {},
+      rank: i   // جایگاه در پرفروش‌ترین‌ها (تعداد فروش به مرورگر داده نمی‌شود)
+    };
+  }
+
+  function applySettings(s) {
+    if (s.brand) CONFIG.brand = s.brand;
+    if (s.tagline != null) CONFIG.tagline = s.tagline;
+    CONFIG.logo = s.logo || ''; CONFIG.logoHeight = Number(s.logo_height) || 48; CONFIG.favicon = s.favicon || '';
+    CONFIG.gateways = Array.isArray(s.gateways) && s.gateways.length ? s.gateways : CONFIG.gateways;
+    CONFIG.phone = s.phone || ''; CONFIG.email = s.email || '';
+    CONFIG.address = s.address || ''; CONFIG.workHours = s.work_hours || ''; CONFIG.contactText = s.contact_text || '';
+    CONFIG.footerText = s.footer_text || ''; CONFIG.copyright = s.copyright || '';
+    if (s.vat_percent != null) CONFIG.vatPercent = Number(s.vat_percent);
+    CONFIG.shippingMethods = Array.isArray(s.shipping_methods) ? s.shipping_methods : [];
+  }
+
+  function applyBoot(data) {
+    if (!data || !Array.isArray(data.products) || !Array.isArray(data.categories)) throw new Error('bad');
+    CATEGORIES = data.categories;
+    PRODUCTS = data.products.map(normalizeProduct);   // سرور از قبل بر اساس فروش مرتب کرده
+    state.slides = Array.isArray(data.slides) ? data.slides : [];
+    applySettings(data.settings || {});
+    state.demo = false;
+  }
+
+  function useDemo() {
+    state.demo = true;
+    PRODUCTS = PRODUCTS.slice().sort((a, b) => (b.sold || 0) - (a.sold || 0)).map((p, i) => normalizeProduct(p, i));
+    state.slides = DEMO_SLIDES;
+    CONFIG.footerText = 'فروشگاه اینترنتی با تمرکز بر کالای اصل، قیمت شفاف و تحویل سریع.';
+    CONFIG.copyright = 'تمام حقوق این فروشگاه محفوظ است. (نسخه نمایشی)';
+    CONFIG.workHours = 'هر روز، ۹ صبح تا ۹ شب';
+    CONFIG.address = 'تهران، خیابان ولیعصر، پلاک ۱۰۰';
+    CONFIG.gateways = [
+      { id: 'zibal', name: 'پرداخت آنلاین', desc: 'پرداخت امن با تمام کارت‌های بانکی', installment: false, percent: 0, tag: '' },
+      { id: 'torob', name: 'پرداخت اقساطی ترب‌پی', desc: 'خرید اعتباری و اقساطی', installment: true, percent: 9, tag: 'خرید ۴ قسطه' },
+      { id: 'digipay', name: 'پرداخت اقساطی دیجی‌پی', desc: 'خرید اعتباری و اقساطی', installment: true, percent: 9, tag: 'خرید ۴ قسطه' }
+    ];
+    CONFIG.shippingMethods = [
+      { id: 1, name: 'پست پیشتاز', cost: 120000, note: 'مدت ارسال ۳ تا ۵ روز کاری', active: true },
+      { id: 2, name: 'باربری (پس‌کرایه)', cost: null, note: 'کرایه هنگام تحویل پرداخت می‌شود', active: true },
+      { id: 3, name: 'پیک موتوری', cost: 60000, note: 'فقط تهران — به‌زودی', active: false }
+    ];
+  }
+
+  // اول داده‌ی تزریق‌شده توسط سرور، بعد درخواست به API، و در نهایت کالاهای نمایشی
+  function bootstrap() {
+    if (window.__BOOT__) {
+      try { applyBoot(window.__BOOT__); return Promise.resolve(); } catch (e) { /* ادامه */ }
+    }
+    return api('/bootstrap').then(applyBoot).catch(useDemo);
+  }
+
+
+  /* ---------------------------------------------------------
+     ۲) وضعیت برنامه
+     --------------------------------------------------------- */
+  const state = {
+    cart: readJSON('hk_cart', {}),
+    slides: [],
+    demo: true,        // true یعنی بک‌اند در دسترس نیست و داده‌ها نمایشی‌اند
+    busy: false,
+    lastOrder: null,
+    filter: null,
+    filterKey: '',
+    form: {},          // مقادیر فرم تسویه، تا با رندر دوباره پاک نشوند
+    gwInfo: {},        // امکان استفاده از هر درگاه برای مبلغ فعلی (از سرور)
+    gwBase: null       // مبلغی که آخرین بار برای آن از سرور پرسیده شد
+  };
+
+  const defaultFilter = () => ({ cat: '', q: '', brands: [], min: '', max: '', avail: false, sort: 'pop', page: 1 });
+
+  /* ---------------------------------------------------------
+     ۳) سبد خرید
+     --------------------------------------------------------- */
+  function cartLines() {
+    return Object.keys(state.cart).map((id) => {
+      const product = productById(id);
+      if (!product) return null;
+      return { product: product, qty: Math.min(state.cart[id], product.stock) };
+    }).filter((line) => line && line.qty > 0);
+  }
+  function cartCount() {
+    return cartLines().reduce((sum, l) => sum + l.qty, 0);
+  }
+  const shipById = (id) => CONFIG.shippingMethods.find((m) => String(m.id) === String(id)) || null;
+  function selectedShipId() {
+    const cur = shipById(state.form.shipping);
+    if (cur && cur.active) return cur.id;
+    const first = CONFIG.shippingMethods.find((m) => m.active);
+    return first ? first.id : null;
+  }
+  const gatewayById = (id) => CONFIG.gateways.find((g) => g.id === id) || null;
+  function visibleGateways() {
+    return CONFIG.gateways.filter((g) => !(state.gwInfo[g.id] && state.gwInfo[g.id].eligible === false));
+  }
+  function selectedGatewayId() {
+    const list = visibleGateways();
+    const cur = list.find((g) => g.id === state.form.gateway);
+    return cur ? cur.id : (list[0] ? list[0].id : 'zibal');
+  }
+  function cartTotals(methodId, gatewayId) {
+    const lines = cartLines();
+    let goods = 0, before = 0;
+    lines.forEach((l) => {
+      goods += l.product.price * l.qty;
+      before += (l.product.old && l.product.old > l.product.price ? l.product.old : l.product.price) * l.qty;
+    });
+    const vat = Math.round(goods * CONFIG.vatPercent / 100);
+    const method = methodId == null ? null : shipById(methodId);
+    const cod = !!method && method.cost === null;
+    const post = (method && method.cost !== null) ? method.cost : 0;
+    const base = goods + vat + post;
+    const gw = gatewayId ? gatewayById(gatewayId) : null;
+    const pct = gw ? Number(gw.percent) || 0 : 0;
+    const commission = Math.round(base * pct / 100);
+    return { goods: goods, discount: before - goods, vat: vat, post: post, cod: cod, method: method, base: base, pct: pct, commission: commission, payable: base + commission, items: lines.length };
+  }
+  function addToCart(id, qty) {
+    const product = productById(id);
+    if (!product) return;
+    if (product.stock <= 0) { toast('این کالا فعلاً موجود نیست'); return; }
+    const next = (state.cart[id] || 0) + (qty || 1);
+    if (next > product.stock) { toast('بیشتر از موجودی انبار نمی‌شود سفارش داد'); return; }
+    state.cart[id] = next;
+    saveJSON('hk_cart', state.cart);
+    syncCart();
+    toast('به سبد خرید اضافه شد');
+  }
+  function setQty(id, qty) {
+    const product = productById(id);
+    if (!product) return;
+    if (qty <= 0) { delete state.cart[id]; }
+    else { state.cart[id] = Math.min(qty, product.stock); }
+    saveJSON('hk_cart', state.cart);
+    syncCart();
+  }
+  function clearCart() {
+    state.cart = {};
+    state.form = {};
+    saveJSON('hk_cart', state.cart);
+    syncCart();
+  }
+  function syncCart() {
+    const badge = $('#cartCount');
+    if (badge) badge.textContent = fa(cartCount());
+    paintDrawer();
+    if (currentPath() === '/checkout') renderCheckout();
+  }
+
+  /* ---------------------------------------------------------
+     ۴) پیام‌های کوتاه (Toast)
+     --------------------------------------------------------- */
+  function toast(message) {
+    const wrap = $('#toasts');
+    if (!wrap) return;
+    const node = document.createElement('div');
+    node.className = 'toast';
+    node.textContent = message;
+    wrap.appendChild(node);
+    setTimeout(() => { node.remove(); }, 2600);
+  }
+
+  /* ---------------------------------------------------------
+     ۵) قطعه‌های قابل استفاده مجدد
+     --------------------------------------------------------- */
+  const catIcon = (id) => (catById(id) || {}).icon || 'box';
+
+  function mediaStyle(product) {
+    const cat = catById(product.cat);
+    return 'style="--h:' + (cat ? cat.hue : 220) + '"';
+  }
+  // اگر کالا عکس دارد عکس، وگرنه آیکون دسته‌بندی
+  function productMedia(product) {
+    return product.image
+      ? '<img src="' + esc(product.image) + '" alt="' + esc(product.title) + '" loading="lazy">'
+      : ico(catIcon(product.cat));
+  }
+
+  function productCard(product) {
+    const off = offPercent(product);
+    const soldOut = product.stock <= 0;
+    return '' +
+      '<article class="card">' +
+        (soldOut ? '<span class="flag out">ناموجود</span>' : (off ? '<span class="flag">٪' + fa(off) + ' تخفیف</span>' : '')) +
+        '<a class="card-media" ' + mediaStyle(product) + ' href="' + productHref(product) + '" aria-label="' + esc(product.title) + '">' + productMedia(product) + '</a>' +
+        '<div class="card-body">' +
+          '<h3 class="card-title"><a href="' + productHref(product) + '">' + esc(product.title) + '</a></h3>' +
+          '<div class="card-meta"><span>' + esc(product.brand) + '</span></div>' +
+          '<div class="card-price">' +
+            '<span class="price-now">' + fa(product.price) + ' <span class="price-unit">تومان</span></span>' +
+            (off ? '<span class="price-old">' + fa(product.old) + '</span>' : '') +
+          '</div>' +
+          '<div class="card-actions">' +
+            '<button class="btn btn-primary" data-act="add" data-id="' + product.id + '"' + (soldOut ? ' disabled' : '') + '>' +
+              (soldOut ? 'ناموجود' : 'افزودن به سبد') + '</button>' +
+            '<button class="btn btn-ghost" data-act="open" data-id="' + product.id + '">جزئیات</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+  }
+
+  function sectionHead(title, link) {
+    return '<div class="section-head"><h2>' + title + '</h2><span class="line"></span>' +
+      (link ? '<a href="' + link + '">مشاهده همه ←</a>' : '') + '</div>';
+  }
+
+  function emptyBox(icon, title, text, ctaHref, ctaText) {
+    return '<div class="empty"><div class="e-ico">' + ico(icon) + '</div><h3>' + title + '</h3><p>' + text + '</p>' +
+      (ctaHref ? '<a class="btn btn-primary" href="' + ctaHref + '" style="margin-top:12px">' + ctaText + '</a>' : '') + '</div>';
+  }
+
+  /* ---------------------------------------------------------
+     ۶) صفحه اصلی: اسلایدر، دسته‌ها، پرفروش‌ترین‌ها
+     --------------------------------------------------------- */
+  function renderHome() {
+    // همه کالاها، مرتب بر اساس تعداد فروش
+    const best = PRODUCTS.slice().sort((a, b) => a.rank - b.rank);
+
+    const html = '' +
+      sliderHtml() +
+
+      '<section class="services">' +
+        service('truck', 'ارسال سریع', 'تحویل ۲۴ تا ۷۲ ساعته') +
+        service('refresh', 'بازگشت کالا', 'تا ۷ روز مهلت') +
+        service('lock', 'خرید امن', 'درگاه بانکی معتبر') +
+        service('headset', 'پشتیبانی', CONFIG.phone) +
+      '</section>' +
+
+      '<section class="section">' + sectionHead('خرید بر اساس دسته‌بندی') +
+        '<div class="cat-grid">' + CATEGORIES.map(catTile).join('') + '</div>' +
+      '</section>' +
+
+      '<section class="section">' + sectionHead('پرفروش‌ترین‌ها', '#/products?sort=pop') +
+        (best.length
+          ? '<div class="grid-products">' + best.map(productCard).join('') + '</div>'
+          : emptyBox('box', 'هنوز کالایی ثبت نشده', 'به‌زودی کالاهای فروشگاه اینجا نمایش داده می‌شوند.')) +
+      '</section>';
+
+    setMain(html);
+    startSlider();
+  }
+
+  function service(icon, title, sub) {
+    return '<div class="service"><div class="s-ico">' + ico(icon) + '</div><div><strong>' + title + '</strong><span>' + sub + '</span></div></div>';
+  }
+  function catTile(cat) {
+    const count = PRODUCTS.filter((p) => p.cat === cat.id).length;
+    return '<a class="cat-tile" href="#/products?cat=' + esc(cat.id) + '">' +
+      '<div class="c-ico" style="--h:' + (cat.hue || 220) + '">' + ico(cat.icon) + '</div>' +
+      '<strong>' + esc(cat.name) + '</strong><span>' + fa(count) + ' کالا</span></a>';
+  }
+
+  /* ---------- اسلایدر ---------- */
+  let sliderTimer = null;
+  let sliderIndex = 0;
+
+  function sliderHtml() {
+    const slides = state.slides || [];
+    if (!slides.length) return '';
+    const items = slides.map((s, i) => {
+      const inner = s.image
+        ? '<img src="' + esc(s.image) + '" alt="' + esc(s.title || 'اسلاید') + '"' + (i ? ' loading="lazy"' : '') + '>' +
+          (s.title ? '<div class="slide-caption">' + esc(s.title) + '</div>' : '')
+        : '<div class="slide-demo" style="--h:' + (s.hue || 222) + '"><strong>' + esc(s.title || '') + '</strong>' +
+          (s.subtitle ? '<span>' + esc(s.subtitle) + '</span>' : '') + '</div>';
+      return s.link
+        ? '<a class="slide" href="' + esc(s.link) + '">' + inner + '</a>'
+        : '<div class="slide">' + inner + '</div>';
+    }).join('');
+    const nav = slides.length > 1
+      ? '<button class="slider-btn prev" data-act="slide-prev" aria-label="اسلاید قبلی">' + ico('chev-r') + '</button>' +
+        '<button class="slider-btn next" data-act="slide-next" aria-label="اسلاید بعدی">' + ico('chev-l') + '</button>' +
+        '<div class="slider-dots">' + slides.map((s, i) => '<button data-act="slide-go" data-i="' + i + '" aria-label="اسلاید ' + fa(i + 1) + '"></button>').join('') + '</div>'
+      : '';
+    return '<section class="slider" id="slider" aria-roledescription="carousel" aria-label="اسلایدر">' + items + nav + '</section>';
+  }
+
+  function showSlide(i) {
+    const slides = $$('#slider .slide');
+    if (!slides.length) return;
+    sliderIndex = (i + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle('on', k === sliderIndex));
+    $$('#slider .slider-dots button').forEach((d, k) => d.classList.toggle('on', k === sliderIndex));
+  }
+  function stopSlider() { if (sliderTimer) { clearInterval(sliderTimer); sliderTimer = null; } }
+  function startSlider() {
+    stopSlider();
+    const box = $('#slider');
+    if (!box) return;
+    showSlide(0);
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || $$('#slider .slide').length < 2) return;
+    const run = () => {
+      stopSlider();
+      sliderTimer = setInterval(() => {
+        if (!$('#slider')) { stopSlider(); return; }
+        showSlide(sliderIndex + 1);
+      }, 5500);
+    };
+    box.addEventListener('mouseenter', stopSlider);
+    box.addEventListener('mouseleave', run);
+    run();
+  }
+
+  /* ---------------------------------------------------------
+     ۷) صفحه لیست کالاها + فیلترها
+     --------------------------------------------------------- */
+  function renderList(params) {
+    const key = (params.get('cat') || '') + '|' + (params.get('q') || '') + '|' + (params.get('sort') || '');
+    if (!state.filter || state.filterKey !== key) {
+      state.filter = defaultFilter();
+      state.filter.cat = params.get('cat') || '';
+      state.filter.q = params.get('q') || '';
+      state.filter.sort = params.get('sort') || 'pop';
+      state.filterKey = key;
+    }
+    const cat = catById(state.filter.cat);
+    const crumb = '<nav class="breadcrumb"><a href="#/">خانه</a><span>/</span>' +
+      (state.filter.q ? '<span>جستجو: ' + esc(state.filter.q) + '</span>' :
+        (cat ? '<span>' + cat.name + '</span>' : '<span>همه کالاها</span>')) + '</nav>';
+
+    setMain(crumb + '<div class="list-layout"><aside id="filters"></aside><section id="results"></section></div>');
+    paintFilters();
+    paintResults();
+  }
+
+  function scopeProducts() {
+    // کالاهای پایه بر اساس دسته و جستجو (بدون فیلترهای کناری)
+    const f = state.filter;
+    let list = PRODUCTS.slice();
+    if (f.cat) list = list.filter((p) => p.cat === f.cat);
+    if (f.q) {
+      const q = f.q.trim().toLowerCase();
+      list = list.filter((p) =>
+        (p.title + ' ' + p.brand + ' ' + p.desc).toLowerCase().indexOf(q) > -1);
+    }
+    return list;
+  }
+
+  function filteredProducts() {
+    const f = state.filter;
+    let list = scopeProducts();
+    if (f.brands.length) list = list.filter((p) => f.brands.indexOf(p.brand) > -1);
+    if (f.min !== '' && !isNaN(f.min)) list = list.filter((p) => p.price >= Number(f.min));
+    if (f.max !== '' && !isNaN(f.max)) list = list.filter((p) => p.price <= Number(f.max));
+    if (f.avail) list = list.filter((p) => p.stock > 0);
+
+    const sorters = {
+      pop: (a, b) => a.rank - b.rank,
+      new: (a, b) => b.id - a.id,
+      cheap: (a, b) => a.price - b.price,
+      expensive: (a, b) => b.price - a.price,
+      discount: (a, b) => offPercent(b) - offPercent(a)
+    };
+    return list.sort(sorters[f.sort] || sorters.pop);
+  }
+
+  function paintFilters() {
+    const f = state.filter;
+    const brands = Array.from(new Set(scopeProducts().map((p) => p.brand))).sort();
+    const html = '' +
+      '<div class="filters">' +
+        '<div class="filter-block"><h4>دسته‌بندی</h4>' +
+          '<label class="check"><input type="radio" name="fcat" value="" data-filter="cat"' + (f.cat === '' ? ' checked' : '') + '> همه کالاها</label>' +
+          CATEGORIES.map((c) =>
+            '<label class="check"><input type="radio" name="fcat" value="' + esc(c.id) + '" data-filter="cat"' + (f.cat === c.id ? ' checked' : '') + '> ' + c.name + '</label>'
+          ).join('') +
+        '</div>' +
+        (brands.length > 1 ?
+        '<div class="filter-block"><h4>برند</h4>' +
+          brands.map((b) =>
+            '<label class="check"><input type="checkbox" value="' + esc(b) + '" data-filter="brand"' + (f.brands.indexOf(b) > -1 ? ' checked' : '') + '> ' + esc(b) + '</label>'
+          ).join('') +
+        '</div>' : '') +
+        '<div class="filter-block"><h4>محدوده قیمت (تومان)</h4>' +
+          '<div class="price-inputs">' +
+            '<input type="number" min="0" id="fmin" placeholder="از" value="' + f.min + '">' +
+            '<span>—</span>' +
+            '<input type="number" min="0" id="fmax" placeholder="تا" value="' + f.max + '">' +
+          '</div>' +
+          '<button class="btn btn-ghost btn-block" style="margin-top:10px" data-act="apply-price">اعمال قیمت</button>' +
+        '</div>' +
+        '<div class="filter-block"><h4>وضعیت</h4>' +
+          '<label class="check"><input type="checkbox" data-filter="avail"' + (f.avail ? ' checked' : '') + '> فقط کالاهای موجود</label>' +
+        '</div>' +
+        '<button class="btn btn-ghost btn-block" data-act="reset-filters">پاک کردن فیلترها</button>' +
+      '</div>';
+    $('#filters').innerHTML = html;
+  }
+
+  function paintResults() {
+    const f = state.filter;
+    const list = filteredProducts();
+    const pages = Math.max(1, Math.ceil(list.length / CONFIG.perPage));
+    if (f.page > pages) f.page = pages;
+    const slice = list.slice((f.page - 1) * CONFIG.perPage, f.page * CONFIG.perPage);
+
+    const toolbar = '' +
+      '<div class="toolbar">' +
+        '<label for="sortSel" style="font-size:13px;font-weight:700">مرتب‌سازی:</label>' +
+        '<select id="sortSel" data-filter="sort">' +
+          opt('pop', 'پرفروش‌ترین', f.sort) + opt('new', 'جدیدترین', f.sort) +
+          opt('cheap', 'ارزان‌ترین', f.sort) + opt('expensive', 'گران‌ترین', f.sort) +
+          opt('discount', 'بیشترین تخفیف', f.sort) +
+        '</select>' +
+        '<span class="count">' + fa(list.length) + ' کالا پیدا شد</span>' +
+      '</div>';
+
+    const body = slice.length
+      ? '<div class="grid-products">' + slice.map(productCard).join('') + '</div>' + pager(f.page, pages)
+      : emptyBox('search', 'کالایی با این مشخصات پیدا نشد', 'فیلترها را کمی بازتر کنید یا عبارت دیگری را جستجو کنید.', '#/products', 'دیدن همه کالاها');
+
+    $('#results').innerHTML = toolbar + body;
+  }
+
+  function opt(value, label, current) {
+    return '<option value="' + value + '"' + (current === value ? ' selected' : '') + '>' + label + '</option>';
+  }
+
+  function pager(page, pages) {
+    if (pages < 2) return '';
+    let buttons = '<button data-act="page" data-page="' + (page - 1) + '"' + (page === 1 ? ' disabled' : '') + '>قبلی</button>';
+    for (let i = 1; i <= pages; i++) {
+      buttons += '<button data-act="page" data-page="' + i + '" class="' + (i === page ? 'active' : '') + '">' + fa(i) + '</button>';
+    }
+    buttons += '<button data-act="page" data-page="' + (page + 1) + '"' + (page === pages ? ' disabled' : '') + '>بعدی</button>';
+    return '<div class="pager">' + buttons + '</div>';
+  }
+
+  /* ---------------------------------------------------------
+     ۸) صفحه محصول
+     --------------------------------------------------------- */
+  function weightText(g) { return g >= 1000 ? fa(Math.round(g / 100) / 10) + ' کیلوگرم' : fa(g) + ' گرم'; }
+
+  function renderProduct(id) {
+    const product = productById(id);
+    if (!product) { render404(); return; }
+    const cat = catById(product.cat);
+    const off = offPercent(product);
+    const inCart = state.cart[product.id] || 0;
+    const room = Math.max(0, product.stock - inCart);
+    // کالاهای مشابه: همان دسته، به ترتیب بیشترین خرید
+    const related = PRODUCTS.filter((p) => p.cat === product.cat && p.id !== product.id).sort((a, b) => a.rank - b.rank).slice(0, 4);
+
+    const specKeys = Object.keys(product.specs || {});
+    const specRows = specKeys.map((k) => '<tr><th>' + esc(k) + '</th><td>' + esc(product.specs[k]) + '</td></tr>').join('');
+    const imgs = product.images && product.images.length ? product.images : (product.image ? [product.image] : []);
+
+    const gallery = '<div class="gallery">' +
+      '<div class="p-media" ' + mediaStyle(product) + ' id="pMain">' +
+        (imgs.length ? '<img src="' + esc(imgs[0]) + '" alt="' + esc(product.title) + '">' : ico(catIcon(product.cat))) + '</div>' +
+      (imgs.length > 1 ? '<div class="thumbs">' + imgs.map((src, i) =>
+        '<button class="thumb-btn' + (i ? '' : ' on') + '" data-act="gallery" data-src="' + esc(src) + '" aria-label="تصویر ' + fa(i + 1) + '"><img src="' + esc(src) + '" alt=""></button>').join('') + '</div>' : '') +
+      '</div>';
+
+    const html = '' +
+      '<nav class="breadcrumb"><a href="#/">خانه</a><span>/</span>' +
+        (cat ? '<a href="#/products?cat=' + esc(cat.id) + '">' + esc(cat.name) + '</a><span>/</span>' : '') +
+        '<span>' + esc(product.title) + '</span></nav>' +
+      '<div class="product">' + gallery +
+        '<div class="p-info">' +
+          '<h1>' + esc(product.title) + '</h1>' +
+          '<div class="p-tags">' +
+            (product.brand ? '<span class="tag">برند: ' + esc(product.brand) + '</span>' : '') +
+            '<span class="tag">کد کالا: ' + esc(product.sku || faDigits(product.id)) + '</span>' +
+            (product.weight ? '<span class="tag">وزن: ' + weightText(product.weight) + '</span>' : '') +
+          '</div>' +
+          '<p class="p-desc">' + esc(product.desc) + '</p>' +
+          (specKeys.length ? '<h2 style="font-size:15px;margin-top:18px">مشخصات</h2>' +
+          '<table class="spec-table">' + specRows + '</table>' : '') +
+        '</div>' +
+        '<aside class="p-buy">' +
+          (off ? '<div style="display:flex;gap:8px;align-items:center;margin-bottom:6px"><span class="off-tag">٪' + fa(off) + '</span><span class="price-old">' + fa(product.old) + '</span></div>' : '') +
+          '<div class="price-now">' + fa(product.price) + ' <span class="price-unit">تومان</span></div>' +
+          '<p class="vat-note">مالیات بر ارزش افزوده (٪' + fa(CONFIG.vatPercent) + ') در مرحله ثبت سفارش به مبلغ اضافه می‌شود.</p>' +
+          '<div class="buy-row"><span>وضعیت</span>' +
+            (product.stock > 0 ? '<span class="stock-ok">موجود در انبار (' + fa(product.stock) + ' عدد)</span>' : '<span class="stock-no">ناموجود</span>') + '</div>' +
+          (room > 0 ? '<div class="buy-row"><span>تعداد</span><div class="qty" data-max="' + room + '">' +
+            '<button data-act="pq-inc" aria-label="افزودن یکی">+</button><span id="pQty">1</span><button data-act="pq-dec" aria-label="کم کردن یکی">−</button></div></div>' : '') +
+          (inCart ? '<p style="font-size:12.5px;color:var(--sabz);font-weight:700">' + fa(inCart) + ' عدد در سبد شماست</p>' : '') +
+          '<button class="btn btn-primary btn-block" style="margin-top:10px" data-act="add-qty" data-id="' + product.id + '"' + (room <= 0 ? ' disabled' : '') + '>' +
+            (product.stock <= 0 ? 'ناموجود' : (room <= 0 ? 'تمام موجودی در سبد شماست' : 'افزودن به سبد خرید')) + '</button>' +
+        '</aside>' +
+      '</div>' +
+      // بخش نظرات: فعلاً غیرفعال
+      '<section class="section">' + sectionHead('نظرات کاربران') +
+        '<div class="soon-box">' + ico('message') +
+          '<div><strong>در حال تکمیل سایت هستیم</strong><span>بخش نظرات به‌زودی اضافه می‌شود.</span></div>' +
+        '</div>' +
+      '</section>' +
+      (related.length ? '<section class="section">' + sectionHead('کالاهای مشابه') +
+        '<div class="grid-products">' + related.map(productCard).join('') + '</div></section>' : '');
+
+    setMain(html);
+  }
+
+  /* ---------------------------------------------------------
+     ۱۰) تسویه حساب و نتیجه پرداخت
+     --------------------------------------------------------- */
+  function renderCheckout() {
+    const lines = cartLines();
+    if (!lines.length) {
+      setMain('<section class="section">' + emptyBox('cart', 'سبد خرید خالی است', 'اول چند کالا انتخاب کنید، بعد برای پرداخت برگردید.', '#/products', 'شروع خرید') + '</section>');
+      return;
+    }
+    const shipId = selectedShipId();
+    const gwId = selectedGatewayId();
+    const t = cartTotals(shipId, gwId);
+    // مبلغ پایه (بدون کارمزد) عوض شده؟ وضعیت درگاه‌های اقساطی را از سرور بپرس
+    const baseT = cartTotals(shipId, null);
+    if (!state.demo && CONFIG.gateways.some((g) => g.installment) && state.gwBase !== baseT.base) {
+      state.gwBase = baseT.base;
+      api('/gateways?amount=' + baseT.base).then((res) => {
+        const map = {};
+        (res.gateways || []).forEach((g) => { map[g.id] = g; });
+        state.gwInfo = map;
+      }).catch(() => { state.gwInfo = {}; }).then(() => { if (currentPath() === '/checkout') renderCheckout(); });
+    }
+    const provinces = ['تهران', 'اصفهان', 'خراسان رضوی', 'فارس', 'آذربایجان شرقی', 'آذربایجان غربی', 'همدان', 'گیلان', 'مازندران', 'البرز', 'خوزستان', 'کرمان', 'یزد', 'قم', 'مرکزی', 'کرمانشاه', 'لرستان', 'هرمزگان', 'سیستان و بلوچستان', 'گلستان', 'اردبیل', 'زنجان', 'سمنان', 'قزوین', 'کردستان', 'بوشهر', 'چهارمحال و بختیاری', 'کهگیلویه و بویراحمد', 'ایلام', 'خراسان شمالی', 'خراسان جنوبی'];
+
+    const shipHtml = CONFIG.shippingMethods.map((m) => {
+      const sel = m.active && String(m.id) === String(shipId);
+      return '<label class="ship-opt' + (m.active ? '' : ' disabled') + (sel ? ' sel' : '') + '">' +
+        '<input type="radio" name="ship" value="' + m.id + '"' + (m.active ? '' : ' disabled') + (sel ? ' checked' : '') + '>' +
+        '<span><strong>' + esc(m.name) + (m.active ? '' : '<em class="tag-off">غیرفعال</em>') + '</strong>' + (m.note ? '<small>' + esc(m.note) + '</small>' : '') + '</span>' +
+        '<b>' + (m.cost === null ? 'پس‌کرایه' : toman(m.cost)) + '</b></label>';
+    }).join('');
+
+    const html = '' +
+      '<nav class="breadcrumb"><a href="#/">خانه</a><span>/</span><span>تکمیل سفارش</span></nav>' +
+      '<div class="checkout">' +
+        '<div class="panel">' +
+          '<h2>اطلاعات گیرنده</h2>' +
+          '<p class="hint">سفارش با پیامک به همین شماره اطلاع‌رسانی می‌شود.</p>' +
+          '<div class="form-grid">' +
+            field('name', 'نام و نام خانوادگی', 'مثلاً علی رضایی') +
+            field('phone', 'شماره موبایل', '۰۹۱۲۳۴۵۶۷۸۹', 'tel') +
+            '<div class="field"><label for="province">استان</label><select id="province">' +
+              provinces.map((p) => '<option' + (state.form.province === p ? ' selected' : '') + '>' + p + '</option>').join('') +
+            '</select><span class="err"></span></div>' +
+            field('city', 'شهر', 'مثلاً ملایر') +
+            '<div class="field full"><label for="address">نشانی کامل</label>' +
+              '<textarea id="address" rows="3" placeholder="خیابان، کوچه، پلاک، واحد">' + esc(state.form.address || '') + '</textarea><span class="err"></span></div>' +
+            field('postal', 'کد پستی (۱۰ رقم)', '۱۲۳۴۵۶۷۸۹۰') +
+            field('note', 'یادداشت برای مأمور ارسال (اختیاری)', 'اختیاری') +
+          '</div>' +
+          '<h2 style="margin-top:22px">روش ارسال</h2>' +
+          (shipId == null ? '<p class="hint" style="color:var(--anar)">فعلاً هیچ روش ارسالی فعال نیست.</p>' : '') +
+          '<div class="ship-list">' + shipHtml + '</div>' +
+          '<h2 style="margin-top:22px">روش پرداخت</h2>' +
+          '<div class="ship-list">' + visibleGateways().map((g) => {
+            const gt = cartTotals(shipId, g.id);
+            const sel = g.id === gwId;
+            return '<label class="ship-opt' + (sel ? ' sel' : '') + '"><input type="radio" name="pay" value="' + esc(g.id) + '"' + (sel ? ' checked' : '') + '>' +
+              '<span><strong>' + esc(g.name) + (g.tag ? '<em class="tag-inst">' + esc(g.tag) + '</em>' : '') + '</strong>' +
+              '<small>' + esc(g.desc || '') + (g.installment ? ' — کارمزد ٪' + fa(g.percent) : '') + '</small></span>' +
+              '<b class="pay-total"><small>مبلغ نهایی</small>' + toman(gt.payable) + '</b></label>';
+          }).join('') + '</div>' +
+          (state.demo ? '<div class="pay-note demo">' + ico('alert') + '<div><strong>حالت نمایشی</strong><span>سرور فروشگاه متصل نیست؛ سفارش واقعی ثبت و پرداخت نمی‌شود.</span></div></div>' : '') +
+        '</div>' +
+        '<aside class="panel" style="position:sticky;top:calc(var(--header-h) + 12px)">' +
+          '<h2>خلاصه سفارش</h2>' +
+          '<div class="sum-row"><span>قیمت کالاها (' + fa(t.items) + ' قلم)</span><span>' + toman(t.goods) + '</span></div>' +
+          (t.discount > 0 ? '<div class="sum-row"><span>سود شما از خرید</span><span class="off">' + toman(t.discount) + '</span></div>' : '') +
+          '<div class="sum-row"><span>مالیات بر ارزش افزوده (٪' + fa(CONFIG.vatPercent) + ')</span><span>' + toman(t.vat) + '</span></div>' +
+          '<div class="sum-row"><span>هزینه ارسال</span><span>' + (!t.method ? '—' : (t.cod ? 'پس‌کرایه' : toman(t.post))) + '</span></div>' +
+          (t.commission > 0 ? '<div class="sum-row"><span>کارمزد خرید اقساطی (٪' + fa(t.pct) + ')</span><span>' + toman(t.commission) + '</span></div>' : '') +
+          '<div class="sum-row total"><span>مبلغ قابل پرداخت</span><span>' + toman(t.payable) + '</span></div>' +
+          (t.cod ? '<p class="vat-note">هزینه ارسال به‌صورت پس‌کرایه هنگام تحویل پرداخت می‌شود و در این مبلغ نیست.</p>' : '') +
+          '<button class="btn btn-gold btn-block" style="margin-top:14px" data-act="place-order"' + (shipId == null ? ' disabled' : '') + '>ثبت و پرداخت سفارش</button>' +
+          '<button class="btn btn-ghost btn-block" style="margin-top:8px" data-act="open-cart">ویرایش سبد خرید</button>' +
+        '</aside>' +
+      '</div>';
+    setMain(html);
+  }
+
+  function field(id, label, placeholder, type) {
+    return '<div class="field"><label for="' + id + '">' + label + '</label>' +
+      '<input id="' + id + '" type="' + (type || 'text') + '" placeholder="' + placeholder + '"' +
+      ' value="' + esc(state.form[id] || '') + '"><span class="err"></span></div>';
+  }
+
+  function showFieldError(id, msg) {
+    const input = document.getElementById(id);
+    if (!input) return;
+    const wrap = input.closest('.field');
+    wrap.classList.toggle('error', !!msg);
+    const box = wrap.querySelector('.err');
+    if (box) box.textContent = msg || '';
+  }
+
+  function placeOrder() {
+    if (state.busy) return;
+    const rules = [
+      { id: 'name', test: (v) => v.length >= 3, msg: 'نام و نام خانوادگی را کامل بنویسید.' },
+      { id: 'phone', test: (v) => /^09\d{9}$/.test(toEnDigits(v)), msg: 'شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود.' },
+      { id: 'city', test: (v) => v.length >= 2, msg: 'نام شهر را وارد کنید.' },
+      { id: 'address', test: (v) => v.length >= 10, msg: 'نشانی را کامل‌تر بنویسید (حداقل ۱۰ حرف).' },
+      { id: 'postal', test: (v) => /^\d{10}$/.test(toEnDigits(v)), msg: 'کد پستی باید دقیقاً ۱۰ رقم باشد.' }
+    ];
+    let firstBad = null;
+    rules.forEach((rule) => {
+      const input = document.getElementById(rule.id);
+      if (!input) return;
+      const ok = rule.test(input.value.trim());
+      showFieldError(rule.id, ok ? '' : rule.msg);
+      if (!ok && !firstBad) firstBad = input;
+    });
+    if (firstBad) { firstBad.focus(); toast('چند فیلد را باید اصلاح کنید'); return; }
+
+    const shipId = selectedShipId();
+    if (shipId == null) { toast('یک روش ارسال انتخاب کنید'); return; }
+    const lines = cartLines();
+    if (!lines.length) return;
+    const val = (id) => document.getElementById(id).value.trim();
+
+    // حالت نمایشی: بدون بک‌اند، فقط صفحه موفقیت نمایشی
+    if (state.demo) {
+      const totals = cartTotals(shipId, selectedGatewayId());
+      state.lastOrder = { code: String(Math.floor(100000 + Math.random() * 900000)), total: totals.payable, name: val('name') };
+      clearCart();
+      go('/success');
+      return;
+    }
+
+    // حالت واقعی: ساخت سفارش و رفتن به درگاه. سبد تا تأیید پرداخت پاک نمی‌شود.
+    const btn = document.querySelector('[data-act="place-order"]');
+    state.busy = true;
+    if (btn) { btn.disabled = true; btn.textContent = 'در حال انتقال به درگاه…'; }
+    api('/orders', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: val('name'), phone: toEnDigits(val('phone')), province: val('province'), city: val('city'),
+        address: val('address'), postal: toEnDigits(val('postal')), note: val('note'),
+        shipping_method_id: shipId,
+        gateway: selectedGatewayId(),
+        items: lines.map((l) => ({ id: l.product.id, qty: l.qty }))
+      })
+    }).then((res) => {
+      if (!res || !res.payment_url) throw new Error('آدرس درگاه دریافت نشد');
+      location.href = res.payment_url;
+    }).catch((err) => {
+      state.busy = false;
+      if (btn) { btn.disabled = false; btn.textContent = 'ثبت و پرداخت سفارش'; }
+      const errors = (err.data && err.data.errors) || {};
+      Object.keys(errors).forEach((k) => showFieldError(k, errors[k]));
+      toast(err.message || 'ثبت سفارش انجام نشد');
+    });
+  }
+
+  function retryPay(code) {
+    if (state.busy || !code) return;
+    state.busy = true;
+    toast('در حال انتقال به درگاه…');
+    api('/orders/' + encodeURIComponent(code) + '/retry', { method: 'POST' }).then((res) => {
+      if (!res || !res.payment_url) throw new Error();
+      location.href = res.payment_url;
+    }).catch((err) => {
+      state.busy = false;
+      toast((err && err.message) || 'پرداخت مجدد ممکن نیست؛ سفارش را دوباره ثبت کنید.');
+    });
+  }
+
+  function toEnDigits(str) {
+    return String(str)
+      .replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+      .replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+  }
+
+  function successHtml(code, total, name) {
+    return '<div class="panel success" style="margin-top:24px">' +
+      '<div class="s-ico">' + ico('check') + '</div>' +
+      '<h2 style="font-size:20px">پرداخت موفق بود، سفارش شما ثبت شد</h2>' +
+      '<p style="color:var(--muted)">' + (name ? esc(name) + ' عزیز، ' : '') + 'سفارش‌تان در صف آماده‌سازی است.</p>' +
+      '<div class="order-code">کد پیگیری: ' + faDigits(code) + '</div>' +
+      (total ? '<div class="sum-row" style="max-width:320px;margin:0 auto"><span>مبلغ پرداخت‌شده</span><span>' + toman(total) + '</span></div>' : '') +
+      '<div class="result-actions"><a class="btn btn-primary" href="#/products">ادامه خرید</a></div>' +
+      '</div>';
+  }
+
+  function renderSuccess(params) {
+    if (state.demo) {
+      const order = state.lastOrder;
+      if (!order) { go('/'); return; }
+      setMain(successHtml(order.code, order.total, order.name));
+      return;
+    }
+    const code = params.get('code');
+    if (!code) { go('/'); return; }
+    setMain('<div class="panel success" style="margin-top:24px"><p style="color:var(--muted)">در حال بررسی وضعیت پرداخت…</p></div>');
+    // وضعیت را از سرور می‌پرسیم تا با تایپ کردن آدرس، صفحه موفقیت الکی نمایش داده نشود
+    api('/orders/' + encodeURIComponent(code)).then((order) => {
+      if (currentPath() !== '/success') return;
+      if (order && order.status === 'paid') {
+        clearCart();
+        setMain(successHtml(order.code || code, order.total, ''));
+      } else {
+        go('/failed?code=' + encodeURIComponent(code) + '&reason=' + (order && order.status === 'pending' ? 'unverified' : 'failed'));
+      }
+    }).catch(() => {
+      if (currentPath() === '/success') go('/failed?code=' + encodeURIComponent(code) + '&reason=unverified');
+    });
+  }
+
+  const FAIL_REASONS = {
+    cancelled: 'پرداخت توسط شما لغو شد.',
+    failed: 'پرداخت انجام نشد یا بانک آن را تأیید نکرد.',
+    timeout: 'زمان پرداخت به پایان رسید.',
+    unverified: 'وضعیت پرداخت شما هنوز تأیید نشده است.'
+  };
+
+  function renderFailed(params) {
+    const code = params.get('code') || '';
+    const reason = FAIL_REASONS[params.get('reason')] || 'پرداخت انجام نشد.';
+    const canRetry = !state.demo && code;
+    setMain('<div class="panel success fail" style="margin-top:24px">' +
+      '<div class="s-ico">' + ico('close') + '</div>' +
+      '<h2 style="font-size:20px">پرداخت ناموفق بود</h2>' +
+      '<p style="color:var(--muted)">' + reason + '</p>' +
+      (code ? '<div class="order-code">کد پیگیری: ' + faDigits(code) + '</div>' : '') +
+      '<p class="result-note">سبد خرید شما حفظ شده است. اگر مبلغی از حساب شما کسر شده، طبق روال بانکی تا ۷۲ ساعت کاری به حساب‌تان برگردانده می‌شود.</p>' +
+      '<div class="result-actions">' +
+        (canRetry ? '<button class="btn btn-gold" data-act="retry-pay" data-code="' + esc(code) + '">تلاش دوباره برای پرداخت</button>' : '') +
+        '<a class="btn btn-primary" href="#/checkout">بازگشت به تکمیل سفارش</a>' +
+        '<a class="btn btn-ghost" href="#/contact">تماس با پشتیبانی</a>' +
+      '</div>' +
+      '</div>');
+  }
+
+  /* ---------------------------------------------------------
+     ۱۱) صفحات ثابت و ۴۰۴
+     --------------------------------------------------------- */
+  function staticPage(path) {
+    if (path === '/contact') {
+      const rows = [];
+      if (CONFIG.phone) rows.push('<li>تلفن: ' + esc(CONFIG.phone) + '</li>');
+      if (CONFIG.email) rows.push('<li>ایمیل: ' + esc(CONFIG.email) + '</li>');
+      if (CONFIG.address) rows.push('<li>نشانی: ' + esc(CONFIG.address) + '</li>');
+      return { title: 'تماس با ما',
+        body: (CONFIG.workHours ? '<p>ساعت پاسخگویی: ' + esc(CONFIG.workHours) + '</p>' : '') +
+          (rows.length ? '<ul class="dots">' + rows.join('') + '</ul>' : '') +
+          (CONFIG.contactText ? '<p>' + esc(CONFIG.contactText).replace(/\n/g, '<br>') + '</p>' : '') +
+          '<h2>قبل از تماس</h2><p>برای پیگیری سفارش، کد پیگیری ۶ رقمی را آماده داشته باشید.</p>' };
+    }
+    return null;
+  }
+
+  function renderStatic(path) {
+    const page = staticPage(path);
+    setMain('<nav class="breadcrumb"><a href="#/">خانه</a><span>/</span><span>' + page.title + '</span></nav>' +
+      '<div class="panel prose" style="margin-top:14px"><h1 style="font-size:22px;margin-bottom:10px">' + page.title + '</h1>' + page.body + '</div>');
+  }
+
+  function render404() {
+    setMain('<section class="section">' + emptyBox('compass', 'این صفحه پیدا نشد', 'شاید نشانی را اشتباه وارد کرده‌اید یا صفحه جابه‌جا شده است.', '#/', 'بازگشت به خانه') + '</section>');
+  }
+  /* ---------------------------------------------------------
+     ۱۲) سبد خرید کشویی
+     --------------------------------------------------------- */
+  function paintDrawer() {
+    const body = $('#drawerBody');
+    const foot = $('#drawerFoot');
+    if (!body || !foot) return;
+    const lines = cartLines();
+    if (!lines.length) {
+      body.innerHTML = emptyBox('cart', 'سبد خرید خالی است', 'هنوز کالایی انتخاب نکرده‌اید.', '#/products', 'دیدن کالاها');
+      foot.innerHTML = '';
+      return;
+    }
+    body.innerHTML = lines.map((line) => {
+      const p = line.product;
+      return '<div class="cart-item">' +
+        '<div class="ci-media" ' + mediaStyle(p) + '>' + productMedia(p) + '</div>' +
+        '<div>' +
+          '<h4>' + esc(p.title) + '</h4>' +
+          '<div class="ci-row">' +
+            '<div class="qty">' +
+              '<button data-act="qty-inc" data-id="' + p.id + '" aria-label="افزودن یکی"' + (line.qty >= p.stock ? ' disabled' : '') + '>+</button>' +
+              '<span>' + fa(line.qty) + '</span>' +
+              '<button data-act="qty-dec" data-id="' + p.id + '" aria-label="کم کردن یکی">−</button>' +
+            '</div>' +
+            '<button class="btn-danger" data-act="remove" data-id="' + p.id + '">حذف</button>' +
+            '<span class="ci-price">' + toman(p.price * line.qty) + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+
+    const t = cartTotals(null);
+    foot.innerHTML =
+      '<div class="sum-row"><span>قیمت کالاها</span><span>' + toman(t.goods) + '</span></div>' +
+      (t.discount > 0 ? '<div class="sum-row"><span>سود شما</span><span class="off">' + toman(t.discount) + '</span></div>' : '') +
+      '<div class="sum-row"><span>مالیات (٪' + fa(CONFIG.vatPercent) + ')</span><span>' + toman(t.vat) + '</span></div>' +
+      '<div class="sum-row total"><span>جمع (بدون هزینه ارسال)</span><span>' + toman(t.payable) + '</span></div>' +
+      '<button class="btn btn-gold btn-block" style="margin-top:12px" data-act="go-checkout">تکمیل سفارش</button>';
+  }
+
+  function openDrawer(open) {
+    $('#drawer').classList.toggle('open', open);
+    $('#backdrop').classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  /* ---------------------------------------------------------
+     ۱۳) جستجوی زنده
+     --------------------------------------------------------- */
+  function paintSuggest(term) {
+    const box = $('#suggest');
+    const q = term.trim().toLowerCase();
+    if (q.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
+    const found = PRODUCTS.filter((p) => (p.title + ' ' + p.brand).toLowerCase().indexOf(q) > -1).slice(0, 6);
+    if (!found.length) {
+      box.innerHTML = '<li style="color:var(--muted)">چیزی پیدا نشد — با نام دیگری امتحان کنید</li>';
+    } else {
+      box.innerHTML = found.map((p) =>
+        '<li data-act="open" data-id="' + p.id + '"><span class="s-ico-sm">' + ico(catIcon(p.cat)) + '</span><span>' + esc(p.title) + '</span>' +
+        '<span class="s-price">' + toman(p.price) + '</span></li>').join('');
+    }
+    box.classList.remove('hidden');
+  }
+
+
+
+  /* ---------------------------------------------------------
+     ۱۵) روتر
+     --------------------------------------------------------- */
+  function setMain(html) {
+    const main = $('#app');
+    const seo = document.getElementById('seo-content');
+    if (seo) seo.remove();
+    main.innerHTML = '<div class="container">' + html + '</div>';
+  }
+
+
+  /* سئو سمت مرورگر: عنوان و توضیح متا هنگام جابه‌جایی بین صفحه‌ها.
+     در بارگذاری اول، متای تزریق‌شده توسط سرور دست‌نخورده می‌ماند. */
+  function setMetaTag(selector, create, attr, value) {
+    let el = document.head.querySelector(selector);
+    if (!el) { el = create(); document.head.appendChild(el); }
+    el.setAttribute(attr, value);
+  }
+  function updateMeta(path, params) {
+    if (!HASH_MODE && !state.routed) return;
+    let title = CONFIG.brand + (CONFIG.tagline ? ' | ' + CONFIG.tagline : ''), desc = CONFIG.footerText || title, robots = 'index,follow';
+    if (path === '/products') {
+      const cat = catById(params.get('cat') || '');
+      title = cat ? 'خرید ' + cat.name + ' | ' + CONFIG.brand : 'همه کالاها | ' + CONFIG.brand;
+      desc = 'فهرست ' + (cat ? cat.name : 'کالاهای') + ' ' + CONFIG.brand + ' با قیمت و موجودی به‌روز.';
+      if (params.get('q') || params.get('sort')) robots = 'noindex,follow';
+    } else if (path.indexOf('/product/') === 0) {
+      const p = productById(path.split('/')[2]);
+      if (p) { title = p.title + (p.brand ? ' | ' + p.brand : '') + ' | خرید از ' + CONFIG.brand; desc = (p.desc || p.title).slice(0, 155); }
+      else robots = 'noindex';
+    } else if (staticPage(path)) {
+      title = staticPage(path).title + ' | ' + CONFIG.brand;
+    } else if (path !== '/') {
+      robots = 'noindex,nofollow';
+      title = (path === '/checkout' ? 'تکمیل سفارش' : path === '/success' ? 'پرداخت موفق' : path === '/failed' ? 'پرداخت ناموفق' : 'صفحه پیدا نشد') + ' | ' + CONFIG.brand;
+    }
+    document.title = title;
+    setMetaTag('meta[name="description"]', () => { const m = document.createElement('meta'); m.name = 'description'; return m; }, 'content', desc);
+    setMetaTag('meta[name="robots"]', () => { const m = document.createElement('meta'); m.name = 'robots'; return m; }, 'content', robots);
+    if (!HASH_MODE) setMetaTag('link[rel="canonical"]', () => { const l = document.createElement('link'); l.rel = 'canonical'; return l; }, 'href', location.origin + location.pathname + (path === '/products' && params.get('cat') ? '?cat=' + params.get('cat') : ''));
+  }
+
+  function router() {
+    const raw = routeUrl();
+    const parts = raw.split('?');
+    const path = parts[0];
+    const params = new URLSearchParams(parts[1] || '');
+
+    if (path !== '/') stopSlider();
+
+    if (path === '/') renderHome();
+    else if (path === '/products') renderList(params);
+    else if (path.indexOf('/product/') === 0) renderProduct(path.split('/')[2]);
+    else if (path === '/checkout') renderCheckout();
+    else if (path === '/success') renderSuccess(params);
+    else if (path === '/failed') renderFailed(params);
+    else if (staticPage(path)) renderStatic(path);
+    else render404();
+
+    // منوی بالا
+    $$('.nav-list a').forEach((a) => {
+      a.classList.toggle('active', a.getAttribute('href') === (HASH_MODE ? '#' : '') + raw);
+    });
+    updateMeta(path, params);
+    if (state.routed && !state.demo && !HASH_MODE) { try { navigator.sendBeacon('/api/hit', new Blob(['1'], { type: 'text/plain' })); } catch (e) { /* مهم نیست */ } }
+    state.routed = true;
+    window.scrollTo(0, 0);
+    openDrawer(false);
+    $('#suggest').classList.add('hidden');
+  }
+
+  /* ---------------------------------------------------------
+     ۱۶) رویدادها
+     --------------------------------------------------------- */
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href]');
+    if (link && !HASH_MODE && !event.defaultPrevented && event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !link.target) {
+      const h = link.getAttribute('href');
+      if (h && h.charAt(0) === '/' && h.charAt(1) !== '/') { event.preventDefault(); go(h); return; }
+    }
+    const target = event.target.closest('[data-act]');
+
+    // بستن پیشنهادهای جستجو با کلیک بیرون
+    if (!event.target.closest('.search')) $('#suggest').classList.add('hidden');
+
+    if (!target) return;
+    const act = target.dataset.act;
+    const id = target.dataset.id;
+
+    if (act === 'add') { event.preventDefault(); addToCart(id, 1); }
+    else if (act === 'open') { event.preventDefault(); const pr = productById(id); if (pr) go(productHref(pr).slice(1)); }
+    else if (act === 'add-qty') { event.preventDefault(); const n = Number((document.getElementById('pQty') || {}).textContent ? toEnDigits(document.getElementById('pQty').textContent) : 1) || 1; addToCart(id, n); if (currentPath().indexOf('/product/') === 0) renderProduct(id); }
+    else if (act === 'pq-inc' || act === 'pq-dec') { const q = document.getElementById('pQty'); const mx = Number(target.closest('.qty').dataset.max) || 1; let v = Number(toEnDigits(q.textContent)) || 1; v = act === 'pq-inc' ? Math.min(mx, v + 1) : Math.max(1, v - 1); q.textContent = fa(v); }
+    else if (act === 'gallery') { const m = document.querySelector('#pMain img'); if (m) m.src = target.dataset.src; document.querySelectorAll('.thumb-btn').forEach((b) => b.classList.toggle('on', b === target)); }
+    else if (act === 'qty-inc') { setQty(id, (state.cart[id] || 0) + 1); }
+    else if (act === 'qty-dec') { setQty(id, (state.cart[id] || 0) - 1); }
+    else if (act === 'remove') { setQty(id, 0); toast('کالا از سبد حذف شد'); }
+    else if (act === 'open-cart') { event.preventDefault(); paintDrawer(); openDrawer(true); }
+    else if (act === 'close-cart') { openDrawer(false); }
+    else if (act === 'go-checkout') { openDrawer(false); go('/checkout'); }
+    else if (act === 'place-order') { placeOrder(); }
+    else if (act === 'retry-pay') { retryPay(target.dataset.code); }
+    else if (act === 'slide-prev') { showSlide(sliderIndex - 1); }
+    else if (act === 'slide-next') { showSlide(sliderIndex + 1); }
+    else if (act === 'slide-go') { showSlide(Number(target.dataset.i)); }
+    else if (act === 'page') {
+      state.filter.page = Number(target.dataset.page);
+      paintResults();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    else if (act === 'apply-price') {
+      state.filter.min = $('#fmin').value;
+      state.filter.max = $('#fmax').value;
+      state.filter.page = 1;
+      paintResults();
+    }
+    else if (act === 'reset-filters') {
+      const cat = state.filter.cat;
+      state.filter = defaultFilter();
+      state.filter.cat = cat;
+      paintFilters();
+      paintResults();
+    }
+  });
+
+  document.addEventListener('change', (event) => {
+    const input = event.target;
+    const kind = input.dataset.filter;
+
+    if (input.name === 'ship') { state.form.shipping = input.value; renderCheckout(); return; }
+    if (input.name === 'pay') { state.form.gateway = input.value; renderCheckout(); return; }
+
+    if (kind === 'cat') {
+      go(input.value ? '/products?cat=' + input.value : '/products');
+      return;
+    }
+    if (kind === 'brand') {
+      const list = state.filter.brands;
+      const index = list.indexOf(input.value);
+      if (input.checked && index === -1) list.push(input.value);
+      if (!input.checked && index > -1) list.splice(index, 1);
+      state.filter.page = 1;
+      paintResults();
+      return;
+    }
+    if (kind === 'avail') { state.filter.avail = input.checked; state.filter.page = 1; paintResults(); return; }
+    if (kind === 'sort') { state.filter.sort = input.value; state.filter.page = 1; paintResults(); return; }
+  });
+
+  // نگه‌داشتن مقادیر فرم تسویه
+  document.addEventListener('input', (event) => {
+    const el = event.target;
+    if (el.id && el.closest('.checkout')) state.form[el.id] = el.value;
+  });
+
+  // جستجو
+  const searchInput = $('#searchInput');
+  let searchTimer = null;
+  searchInput.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    const value = searchInput.value;
+    searchTimer = setTimeout(() => paintSuggest(value), 160);
+  });
+  searchInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      const term = searchInput.value.trim();
+      $('#suggest').classList.add('hidden');
+      go(term ? '/products?q=' + encodeURIComponent(term) : '/products');
+    }
+    if (event.key === 'Escape') $('#suggest').classList.add('hidden');
+  });
+  $('#searchBtn').addEventListener('click', () => {
+    const term = searchInput.value.trim();
+    go(term ? '/products?q=' + encodeURIComponent(term) : '/products');
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') openDrawer(false);
+  });
+
+  /* ---------------------------------------------------------
+     ۱۸) راه‌اندازی
+     --------------------------------------------------------- */
+  function buildNav() {
+    const links = [{ href: '#/', label: 'صفحه اصلی' }]
+      .concat(CATEGORIES.map((c) => ({ href: '#/products?cat=' + esc(c.id), label: esc(c.name) })))
+      .concat([{ href: '#/contact', label: 'تماس با ما' }]);
+    $('#navList').innerHTML = links.map((l) => '<li><a href="' + l.href + '">' + l.label + '</a></li>').join('');
+  }
+
+  function buildFooter() {
+    $('#footerCats').innerHTML = CATEGORIES.slice(0, 6)
+      .map((c) => '<li><a href="#/products?cat=' + esc(c.id) + '">' + esc(c.name) + '</a></li>').join('');
+    $('#year').textContent = new Date().toLocaleDateString('fa-IR', { year: 'numeric' });
+    $('#footerAbout').textContent = CONFIG.footerText;
+    $('#copyright').textContent = CONFIG.copyright;
+    const rows = [];
+    if (CONFIG.phone) rows.push('<p>تلفن پشتیبانی: ' + esc(CONFIG.phone) + (CONFIG.workHours ? '<br>' + esc(CONFIG.workHours) : '') + '</p>');
+    if (CONFIG.email) rows.push('<p>ایمیل: ' + esc(CONFIG.email) + '</p>');
+    if (CONFIG.address) rows.push('<p>نشانی: ' + esc(CONFIG.address) + '</p>');
+    $('#footerContact').innerHTML = rows.join('');
+    $$('.brand-name').forEach((n) => { n.textContent = CONFIG.brand; });
+    const tag = $('#brandTagline'); if (tag) tag.textContent = CONFIG.tagline || '';
+    const mark = $('#brandMark');
+    const txt = document.querySelector('.brand-text');
+    if (mark) {
+      if (CONFIG.logo) {
+        mark.innerHTML = '<img src="' + esc(CONFIG.logo) + '" alt="' + esc(CONFIG.brand) + '" style="height:' + CONFIG.logoHeight + 'px">';
+        mark.classList.add('has-logo');
+        if (txt) txt.style.display = 'none';      // نام سایت کنار لوگو نمایش داده نمی‌شود
+      } else {
+        mark.textContent = (CONFIG.brand || 'ح').charAt(0); mark.classList.remove('has-logo');
+        if (txt) txt.style.display = '';
+      }
+    }
+    if (CONFIG.favicon) {
+      let ic = document.head.querySelector('link[rel="icon"]');
+      if (!ic) { ic = document.createElement('link'); ic.rel = 'icon'; document.head.appendChild(ic); }
+      ic.href = CONFIG.favicon;
+    }
+  }
+
+  // اول از بک‌اند می‌پرسیم؛ اگر در دسترس نبود، کالاهای نمایشی
+  setMain('<div class="empty" style="margin-top:24px"><p>در حال بارگذاری فروشگاه…</p></div>');
+  bootstrap().then(() => {
+    // کالاهایی که دیگر وجود ندارند از سبد حذف شوند
+    Object.keys(state.cart).forEach((id) => { if (!productById(id)) delete state.cart[id]; });
+    saveJSON('hk_cart', state.cart);
+    buildNav();
+    buildFooter();
+    $('#cartCount').textContent = fa(cartCount());
+    paintDrawer();
+    // آدرس‌های داخلی «#/…» روی سرور به آدرس تمیز تبدیل می‌شوند (برای ربات‌های جستجو)
+    if (!HASH_MODE) {
+      const fix = (a) => a.setAttribute('href', a.getAttribute('href').slice(1));
+      const scan = (root) => { if (root.matches && root.matches('a[href^="#/"]')) fix(root); if (root.querySelectorAll) root.querySelectorAll('a[href^="#/"]').forEach(fix); };
+      new MutationObserver((muts) => muts.forEach((m) => m.addedNodes.forEach((n) => { if (n.nodeType === 1) scan(n); }))).observe(document.body, { childList: true, subtree: true });
+      scan(document.body);
+      window.addEventListener('popstate', router);
+    } else {
+      window.addEventListener('hashchange', router);
+    }
+    router();
+  });
+})();
+
+  </script>
+</body>
+</html>
